@@ -1,6 +1,6 @@
 # STATUS.md — niaz.kz (Engineering Brand & B2B Product Studio)
 
-> Соңғы жаңарту: `2026-11-14` · Негізгі бранч: `main` · Продакшн: `https://niaz.kz`
+> Соңғы жаңарту: `2026-12-06` · Негізгі бранч: `main` · Продакшн: `https://niaz.kz`
 
 ---
 
@@ -90,6 +90,17 @@
 - [ ] **Google Search Console — Validate Fix:** Индексация қателері (`Page with redirect`, `Alternate page with proper canonical tag`, `404`) кодта түзетілді; GSC кабинетінде **Validate Fix** батырмасын басып, қайта индекстелуін бақылау.
 - [ ] **Distributed Rate-Limiting (қажеттілікке қарай):** `/api/contact` және `/api/visit` ішіндегі in-memory `Map` кэшін трафик артқанда Vercel KV немесе Upstash Redis-ке көшіру.
 - [ ] **Кейстерге Redacted UI скриншоттарын қосу (қалауыңызша):** Ішкі `/projects/[slug]` беттеріндегі интерактивті консольдік превьюлерді (`ProductVisualPreview.tsx`) құпия деректері жасырылған нақты интерфейс скриншоттарымен толықтыру.
-- [ ] **Репозиторий тазалығы (Housekeeping):**
-  - `.gitignore` файлына жалпы `/*.pdf` ережесін қосу (қазір жұмыс папкасында untracked жергілікті баспа PDF файлы бар).
-  - `package.json` ішіндегі `"name": "temp-app"` өрісін `"niaz-portfolio"` атауына ауыстыру.
+- [x] **Репозиторий тазалығы (Housekeeping):** `.gitignore` ішіне `/*.pdf` ережесі қосылды, `package.json` (`niaz-portfolio`, `node >= 20`) және `README.md` жаңа компьютерге көшуге толық бейімделді.
+
+---
+
+## 5. Жаңа Компьютерде Іске Қосу (Migration Checklist)
+
+```bash
+git clone https://github.com/Jauysh/portfolio-website.git
+cd portfolio-website
+npm ci
+# Құпия айнымалыларды Vercel-ден бір командамен тарту (немесе ескі компьютердегі .env.local файлын көшіру):
+npx vercel login && npx vercel link && npx vercel env pull .env.local
+npm run dev
+```

@@ -1,42 +1,61 @@
-# Azamat Jauysh (Азамат Жауыш) — Engineering Portfolio & B2B Product Showcase
+# Azamat Jauysh (Азамат Жауыш) — Engineering Brand & B2B Product Studio (`niaz.kz`)
 
-**Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect**
+**Full-Stack & AI Product Engineer | GovTech, EdTech & Enterprise Infrastructure Architect**
 
-End-to-End architect of the digital ecosystem for an 8-campus international K-12 educational network, building high-concurrency web platforms, multimodal AI EdTech SaaS products, and enterprise SD-WAN / Proxmox cloud infrastructure.
-
----
-
-## 🎯 Positioning (Personal Engineering Brand + B2B Product Showcase — 11 Systems)
-
-1. **Flagship AI & EdTech SaaS (`ai-saas`)**
-   - **OmniCheck (`*.omnicheck.kz`)** — Multi-Tenant AI Homework Grading, 64-bit Perceptual `dHash` Anti-Plagiarism, HTML5 Canvas Top-7% GDPR Privacy Shield & 24/7 Socratic Tutor (`Next.js 14`, `Gemini 2.0 Flash Vision`, `GPT-4o`, `Redis + BullMQ`, `PostgreSQL + Prisma`).
-2. **High-Concurrency & Enterprise School Systems (`edtech-enterprise`)**
-   - **LuminaMath Moldova (`luminamath.orizont.md`)** — National Math Olympiad platform on Google Cloud Run (`1,200` concurrency, atomic 6-digit ID generator, stateless PostgreSQL `BYTEA` OMR PDF streaming).
-   - **SSP (`Subject Selection Platform`)** — 3-stage academic elective engine with PostgreSQL `Serializable` transaction isolation (`0%` seat overbooking) & real-time `Socket.IO` quota broadcasts.
-   - **GM-App (`Multi-Campus Executive MIS & Admissions CRM`)** — 7-campus executive admissions MIS, 5-stage entrance exam funnel & regional outreach CRM (`50+` managers).
-   - **EduStaff IAM (`Multi-Campus HR, Digital CV & Google Workspace Portal`)** — Consolidated `619` IAM accounts into `239` active faculty profiles (`~27 MB RAM`, `13.3 ms` TTFB, 1-click IAM offboarding & GDPR public API).
-   - **Enterprise Media OS & AI Content Hub (`29 Channels`)** — Zero-Password AI Media Hub (`Gemini 2.5 Flash` ethical/quality moderation, 4-language auto-translation, HTML5 Canvas Design Studio, Unified Inbox & GM-App quota triggers).
-   - **Multi-Campus Corporate Web Portal, Super-Admin CMS & 3D-Secure Gateway** — 30-route Hybrid `Next.js 14 + PHP 8.4 CMS Bridge`, live 15-field bank `3D-Secure` tuition payment gateway, `2,773` GDPR-hardened alumni profiles & `llms.txt` GEO/AEO.
-3. **Network, Proxmox Cloud & Security Infrastructure (`infra-devops`)**
-   - **Multi-Campus SD-WAN, 5-Layer Logical DMZ & Zero-IOPS NOC/Helpdesk** — MikroTik RouterOS v7 (`CRS418` + `RB4011`), `CAPsMAN Wi-Fi 6`, `FreeRADIUS 802.1X`, custom Python + `SQLite 3 WAL` Helpdesk & NOC (`~12 MB RAM`, `23.6 ms` TTFB — **41x faster**), `Ansible` nightly router DR, `chattr +i` immutable backups & `100 TB` Google Workspace.
-4. **ERP, FinTech & Consumer Apps (`erp-consumer`)**
-   - **My-Family («Береке» PWA)** — Offline-first family routine & Digital Detox PWA (`Supabase Realtime` + `Telegram Bot API`).
-   - **1C:Enterprise 8.3 Cluster (`KotofeyRetail`)** — Client-server 1C 8.3.25 on Ubuntu Linux + `Postgres Pro 1C 16` + `1C:EDT + Git` XML pipeline.
-   - **Engineering Command Center** — Zero-dependency GTD & WIP-limit engineering OS.
+Official B2B engineering studio and case study showcase (`https://niaz.kz`), built with **Next.js 16 (App Router, SSG)**, **React 19**, **TypeScript 5**, **Tailwind CSS v4**, and **`next-intl` (`kk` / `en` / `ru`)**.
 
 ---
 
-## 🌍 Multilingual Support (`next-intl`)
+## 🏛 3-Flagship Architecture (`13` Production Systems)
 
-- **`kk`** — Қазақша (Default)
-- **`en`** — English
-- **`ru`** — Русский
+1. **GovTech AI & B2B Procurement Intelligence**
+   - **Auto-Tender GovTech AI** — Multi-portal procurement radar across 5 national tender platforms, 4-layer Neuro-Symbolic AI verifier, Pre-RFP budget forecasting, and domestic/1688/OEM landed-cost ROI engine.
+2. **Agentic EdTech AI**
+   - **OmniCheck Agentic AI** — Multimodal notebook grading, 4 workspace modes, client-side HTML5 Canvas Top-7% GDPR PII Mask, 64-bit `dHash` anti-plagiarism, and automated `Concept Gap -> Mastery Recovery -> Morning Warm-up` loop.
+3. **8-Unit Unified K-12 Digital OS & Enterprise Infrastructure**
+   - **Core K-12 SIS & API Gateway** — Central `PostgreSQL 16` Single Source of Truth consolidating `481` legacy forms into `9` normalized modules with Google Workspace RBAC.
+   - **LuminaMath Olympiad Platform** — High-concurrency national math olympiad engine (`1,200` simultaneous participants, stateless OMR PDF streaming).
+   - **EduStaff HR & Workspace IAM** — `582` staff IAM records, `239` trilingual digital CVs, and QR-verified A4 olympiad diplomas (`13.3 ms` TTFB).
+   - **GM-App Admissions MIS**, **SSP Elective Engine**, **3D-Secure Corporate Web CMS**, **5-Agent AI Media OS**, **CampusCast Smart TV Signage (`7` campuses)**, and **Multi-Campus WireGuard SD-WAN / Proxmox LXC (`CT 100 – CT 107`)**.
+   - **ERP & Consumer PWA** — **My Family** offline-first PWA and **1C:Enterprise 8.3.25 + Postgres Pro 16** Linux cluster.
 
 ---
 
-## 🚀 Running Locally
+## 💻 Quick Start on a New Computer (Migration Guide)
 
+### 1. Prerequisites
+- **Node.js `>= 20.x`** (LTS recommended) & `npm`
+- **Git** (and optionally **Vercel CLI** for pulling production env secrets in one command)
+
+### 2. Clone & Install Deterministic Dependencies
 ```bash
-npm install
-npm run dev
+git clone https://github.com/Jauysh/portfolio-website.git
+cd portfolio-website
+npm ci
 ```
+
+### 3. Configure Environment Variables (`.env.local`)
+Secrets are never committed to Git. Create `.env.local` using **Option A** (automatic via Vercel) or **Option B** (manual from `.env.example`):
+
+**Option A — Pull directly from Vercel (`portfolio-website`):**
+```bash
+npx vercel login
+npx vercel link
+npx vercel env pull .env.local
+```
+
+**Option B — Copy template manually:**
+```bash
+cp .env.example .env.local
+# Fill in TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET, OWNER_IPS
+```
+
+### 4. Run, Verify & Deploy
+```bash
+npm run dev      # Local dev server -> http://localhost:3000
+npm run lint     # ESLint v9 check (0 warnings/errors expected)
+npm run build    # Full Next.js 16 SSG production build (64 static pages)
+```
+Pushing to `origin/main` automatically triggers a production deployment on Vercel (`https://niaz.kz`).
+
+> 📖 Read [`AGENTS.md`](./AGENTS.md) and [`STATUS.md`](./STATUS.md) before modifying routes, `src/proxy.ts`, or SEO/CSP headers.
