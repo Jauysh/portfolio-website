@@ -62,14 +62,14 @@ export default function InfrastructurePage() {
     },
     {
       ct: "CT 106",
-      name: "EduStaff HR, Olympiad Registry & Google Workspace IAM",
+      name: "EduStaff HR/IAM + Factura B2B (Rust 1.1 MB) + GM-App + Media OS",
       role:
         locale === "kk"
-          ? "8 бөлімшенің 582 IAM аккаунты, 239 мұғалім портфолиосы және QR олимпиада дипломдары (~27 MB RAM, 13.3 ms TTFB — 15x жылдам)"
+          ? "582 IAM & QR дипломдар (13.3 мс TTFB), ~1.1 МБ RAM статикалық Rust Factura B2B шот төлеу порталы, GM-App MIS және Zero-SQLite Media Studio"
           : locale === "ru"
-          ? "Платформа HR и IAM для 582 записей сотрудников, 239 педагогов и QR-дипломов олимпиад (~27 МБ RAM, 13.3 мс TTFB)"
-          : "HR, Olympiad medal registry & Google Workspace IAM for 582 staff records & 239 faculty profiles (~27 MB RAM, 13.3 ms TTFB)",
-      spec: "Next.js · SQLite/JSON · Google OAuth 2.0",
+          ? "582 IAM и QR-дипломы (13.3 мс TTFB), статический Rust-портал Factura B2B (~1.1 МБ RAM), GM-App MIS и Zero-SQLite Media Studio"
+          : "582 IAM & QR diplomas (13.3 ms TTFB), ~1.1 MB RAM static Rust Factura B2B payables portal, GM-App MIS & Zero-SQLite Media Studio",
+      spec: "Rust (musl) · Next.js · SQLite WAL · Google SSO",
     },
     {
       ct: "CT 107",
@@ -166,7 +166,7 @@ export default function InfrastructurePage() {
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl sm:rounded-full bg-emerald-500/10 border border-emerald-500/20 text-[11px] sm:text-xs font-mono text-emerald-700 dark:text-emerald-400 max-w-full">
               <Network className="w-3.5 h-3.5 shrink-0" />
               <span className="break-words">
-                7–8 CAMPUSES SD-WAN · PROXMOX VE CLUSTER · 5-LAYER DMZ · 100 TB WORKSPACE
+                8-SITE SD-WAN · PROXMOX VE 9.2 · 6× ADGUARD DNS · 5-LAYER DMZ · 100 TB CLOUD
               </span>
             </div>
 
@@ -180,10 +180,10 @@ export default function InfrastructurePage() {
 
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-gray/90 leading-relaxed">
               {locale === "kk"
-                ? "Молдованың бірнеше қаласындағы (Кишинёв, Дурлешть, Бельцы, Чадыр-Лунга) 7–8 оқу кампусын бірыңғай WireGuard SD-WAN желісіне біріктіру, ауыр легаси жүйелерді ультра-жылдам Python/SQLite WAL сервистерімен алмастыру және 100 TB Google Workspace экожүйесін басқару."
+                ? "8 SD-WAN нүктесін (7 кампус + HQ, 6× AdGuard Split-Horizon DNS), Proxmox VE 9.2 (`CT 100–107` Rust/Python/Next.js) кластерін, Google SSO IT Репозиторийін және 100 TB Google Workspace экожүйесін біріктіру."
                 : locale === "ru"
-                ? "Объединение 7–8 учебных кампусов в нескольких городах Молдовы (Кишинев, Дурлешты, Бельцы, Чадыр-Лунга) в единую сеть WireGuard SD-WAN, замена тяжелых legacy-систем на сверхбыстрые сервисы Python/SQLite WAL и управление пулом 100 ТБ Google Workspace."
-                : "Unifying 7–8 campuses across multiple cities in Moldova via MikroTik WireGuard SD-WAN, replacing heavy legacy monitoring/helpdesk stacks with ultra-fast Python/SQLite WAL daemons, and governing a 100 TB Google Workspace ecosystem."}
+                ? "Объединение 8 узлов SD-WAN (7 кампусов + HQ, 6× AdGuard Split-Horizon DNS), кластера Proxmox VE 9.2 (`CT 100–107` Rust/Python/Next.js), Google SSO IT-репозитория и 100 ТБ Workspace."
+                : "Unifying 8 SD-WAN sites (7 campuses + HQ, 6× AdGuard Split-Horizon DNS), Proxmox VE 9.2 (`CT 100–107` Rust/Python/Next.js), Google SSO Read-Only IT Repo, and 100 TB Google Workspace."}
             </p>
           </div>
 

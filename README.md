@@ -1,23 +1,24 @@
 # Azamat Jauysh (Азамат Жауыш) — Engineering Brand & B2B Product Studio (`niaz.kz`)
 
-**Full-Stack & AI Product Engineer | GovTech, EdTech & Enterprise Infrastructure Architect**
+**AI SaaS, Rust Systems & Enterprise IT Infrastructure Architect**
 
 Official B2B engineering studio and case study showcase (`https://niaz.kz`), built with **Next.js 16 (App Router, SSG)**, **React 19**, **TypeScript 5**, **Tailwind CSS v4**, and **`next-intl` (`kk` / `en` / `ru`)**.
 
 ---
 
-## 🏛 3-Flagship Architecture (`13` Production Systems)
+## 🏛 Architecture (`18` Production Systems)
 
-1. **GovTech AI & B2B Procurement Intelligence**
-   - **Auto-Tender GovTech AI** — Multi-portal procurement radar across 5 national tender platforms, 4-layer Neuro-Symbolic AI verifier, Pre-RFP budget forecasting, and domestic/1688/OEM landed-cost ROI engine.
-2. **Agentic EdTech AI**
-   - **OmniCheck Agentic AI** — Multimodal notebook grading, 4 workspace modes, client-side HTML5 Canvas Top-7% GDPR PII Mask, 64-bit `dHash` anti-plagiarism, and automated `Concept Gap -> Mastery Recovery -> Morning Warm-up` loop.
-3. **8-Unit Unified K-12 Digital OS & Enterprise Infrastructure**
-   - **Core K-12 SIS & API Gateway** — Central `PostgreSQL 16` Single Source of Truth consolidating `481` legacy forms into `9` normalized modules with Google Workspace RBAC.
-   - **LuminaMath Olympiad Platform** — High-concurrency national math olympiad engine (`1,200` simultaneous participants, stateless OMR PDF streaming).
-   - **EduStaff HR & Workspace IAM** — `582` staff IAM records, `239` trilingual digital CVs, and QR-verified A4 olympiad diplomas (`13.3 ms` TTFB).
-   - **GM-App Admissions MIS**, **SSP Elective Engine**, **3D-Secure Corporate Web CMS**, **5-Agent AI Media OS**, **CampusCast Smart TV Signage (`7` campuses)**, and **Multi-Campus WireGuard SD-WAN / Proxmox LXC (`CT 100 – CT 107`)**.
-   - **ERP & Consumer PWA** — **My Family** offline-first PWA and **1C:Enterprise 8.3.25 + Postgres Pro 16** Linux cluster.
+1. **Commercial AI SaaS & Rust Products (`ai-saas`)**
+   - **Auto-Tender** (`https://tenderscan.kz`) — 5 procurement portals, 4-layer neuro-symbolic AI verifier, `$0`-idle Cloud Run, Kaspi Pay + Polar.sh 24/7 MoR.
+   - **OmniCheck v2** (`https://omnicheck.niaz.kz`) — 4-scale Vision AI homework grading & Mastery Recovery SaaS (`KK/RU/EN/AR` RTL), Top-7% Canvas GDPR shield, QR/PIN auth.
+   - **OpenNote** (`https://opennote.niaz.kz`) — `2.3 MB` Rust (Tauri v2) + 4K DirectInk smartboard suite (`60 FPS` on `4 GB` OPS), `0px` PDF overlay, Cloudflare Workers/D1 offline `ON1.` keys.
+   - **UnlockBoard** — 5-crate Rust (`Edition 2024`) smartboard MDM: Windows `LocalSystem` service, `egui` lock UI, Ed25519 pairing & single-use offline TOTP.
+2. **Unified K-12 Digital OS & National Competitions (`edtech-enterprise`)**
+   - **Core K-12 SIS** (`CT 107` 100% DB-First PostgreSQL 16 SSOT), **LuminaMath**, **Infomatrix**, **EduStaff HR/IAM**, **GM-App MIS**, **SSP Electives**, **3D-Secure Web CMS**, and **Enterprise Media OS v2.2**.
+3. **SD-WAN, Proxmox 9.2, Smart TV & Hardware OMR (`infra-devops`)**
+   - **OMR Exam Platform** (Sekonic SR-6000 `.NET 8` USB Agent + FastAPI + 2-plate CMYK PDF), **CampusCast Smart TV** (`~13 MB` Zero-Dep Python, HTTP 206, `ffmpeg`), and **8-Site WireGuard SD-WAN / 6× AdGuard DNS / 5-Layer DMZ**.
+4. **Rust FinTech, 1C ERP & Family OS (`erp-consumer`)**
+   - **Factura B2B** (`~1.1 MB` static `musl` Rust accounts payable & bank export), **«Береке» 5-Tab Family OS** (Habits, YNAB Finance, 44-dish Menu, WHO First-Aid), and **1C:Enterprise 8.3 + Postgres Pro 16**.
 
 ---
 
@@ -54,7 +55,7 @@ cp .env.example .env.local
 ```bash
 npm run dev      # Local dev server -> http://localhost:3000
 npm run lint     # ESLint v9 check (0 warnings/errors expected)
-npm run build    # Full Next.js 16 SSG production build (64 static pages)
+npm run build    # Full Next.js 16 SSG production build (79 static pages)
 ```
 Pushing to `origin/main` automatically triggers a production deployment on Vercel (`https://niaz.kz`).
 

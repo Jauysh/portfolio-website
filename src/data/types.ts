@@ -23,6 +23,7 @@ export interface ProjectItem {
   block: ProjectBlockId;
   featured?: boolean;
   b2bReady?: boolean;
+  liveUrl?: string;
   title: LocalizedText;
   subtitle: LocalizedText;
   domainOrPort: string | LocalizedText;

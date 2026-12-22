@@ -4,6 +4,7 @@ import { setRequestLocale } from "next-intl/server";
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   CheckCircle2,
   Cpu,
   Layers,
@@ -232,7 +233,24 @@ export default async function ProjectDetailPage({
           </p>
 
           {/* Primary Action Bar */}
-          <div className="pt-2 flex flex-wrap items-center gap-4">
+          <div className="pt-2 flex flex-wrap items-center gap-3.5">
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 text-slate-950 font-bold text-sm hover:bg-emerald-400 transition-all shadow-lg"
+              >
+                <span>
+                  {locale === "kk"
+                    ? `Өнімді ашу (${project.liveUrl.replace(/^https?:\/\//, "")})`
+                    : locale === "ru"
+                    ? `Открыть продукт (${project.liveUrl.replace(/^https?:\/\//, "")})`
+                    : `Open Live Product (${project.liveUrl.replace(/^https?:\/\//, "")})`}
+                </span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+            )}
             <Link
               href={`/contact?product=${project.slug}`}
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-slate-900 text-white dark:bg-amber dark:text-slate-950 font-bold text-sm hover:opacity-90 transition-all shadow-lg"

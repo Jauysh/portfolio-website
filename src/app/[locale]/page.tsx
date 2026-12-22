@@ -20,17 +20,19 @@ import ExecutivePortrait from "@/components/ExecutivePortrait";
 import FlagshipBento from "@/components/FlagshipBento";
 
 const CORE_STACK = [
+  "Rust (Tauri v2 & Axum)",
   "Next.js 16 & React 19",
   "TypeScript & Python 3.12",
   "FastAPI & Pydantic v2",
-  "Gemini 2.5 Vision & GPT-4o",
-  "PostgreSQL 16 (Serializable)",
-  "Redis 7 & BullMQ",
-  "SQLite 3 WAL (~12MB RAM)",
-  "Google Cloud Run",
+  "Gemini 2.5 Vision AI",
+  "Ed25519 & Offline TOTP",
+  "PostgreSQL 16 (SSOT)",
+  "SQLite 3 WAL (~1.1–12MB)",
+  "Windows .NET 8 USB Bridge",
+  "Polar.sh & Kaspi B2B",
+  "Google Cloud Run ($0 Idle)",
   "MikroTik WireGuard SD-WAN",
-  "Proxmox VE & 5-Layer DMZ",
-  "Google Workspace Admin SDK",
+  "Proxmox VE 9.2 & 5-Layer DMZ",
   "1C:Enterprise 8.3 & Git/EDT",
 ];
 

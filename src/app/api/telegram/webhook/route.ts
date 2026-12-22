@@ -77,12 +77,12 @@ export async function POST(req: NextRequest) {
         ],
         [
           {
-            text: "🚀 13 B2B & AI Жүйелер",
+            text: "🚀 18 B2B, AI & Rust Жүйесі",
             url: "https://niaz.kz/projects",
           },
           {
             text: "📡 Auto-Tender AI",
-            url: "https://niaz.kz/projects/auto-tender",
+            url: "https://tenderscan.kz",
           },
         ],
         [
@@ -104,10 +104,11 @@ export async function POST(req: NextRequest) {
         ``,
         `🏛 <b>niaz.kz (ЖК «NIAZ»)</b> — <b>Азамат Жауыштың</b> ресми B2B өнімдер экожүйесі мен инженерлік ассистентіне қош келдіңіз.`,
         ``,
-        `<b>Негізгі 3 флагмандық экожүйе:</b>`,
-        `• 📡 <b>Auto-Tender GovTech AI</b> — 5 тендер порталы, 4-қабатты ЖИ верификаторы & ҚР/1688/OEM ROI`,
-        `• 🧠 <b>OmniCheck Agentic AI</b> — Дәптер тексеру, Mastery Recovery циклі & GDPR Privacy Shield`,
-        `• 🏛 <b>8-Кампустық K-12 OS</b> — Core SIS (481→1 БД), LuminaMath, HR/IAM, Smart TV & SD-WAN`,
+        `<b>Негізгі коммерциялық өнімдер мен экожүйе (18 жүйе):</b>`,
+        `• 📡 <b>Auto-Tender GovTech AI</b> (tenderscan.kz) — 5 портал, 4-қабатты ЖИ, Kaspi + Polar.sh`,
+        `• 🧠 <b>OmniCheck v2 AI</b> (omnicheck.niaz.kz) — Дәптер тексеру, Mastery Recovery & GDPR Shield`,
+        `• ⚡ <b>OpenNote &amp; UnlockBoard</b> (opennote.niaz.kz) — 2.3 МБ Rust смарт-тақта &amp; Ed25519 MDM`,
+        `• 🏛 <b>8-Кампустық K-12 OS, Factura (Rust 1.1 МБ) &amp; OMR Hardware</b>`,
         ``,
         `👇 Төмендегі батырмалар арқылы платформаны ашыңыз немесе осы чатқа сұрағыңызды жаза беріңіз — хабарламаңыз тікелей Азаматқа жетеді!`,
       ].join("\n");
@@ -118,20 +119,20 @@ export async function POST(req: NextRequest) {
 
     if (text.startsWith("/projects")) {
       const projectsText = [
-        `🚀 <b>niaz.kz — 13 Өндірістік B2B & AI Жүйесі:</b>`,
+        `🚀 <b>niaz.kz — 18 Өндірістік AI, Rust &amp; Enterprise Жүйесі:</b>`,
         ``,
         `1️⃣ <b>Auto-Tender GovTech AI</b> — <a href="https://niaz.kz/projects/auto-tender">Case Study</a>`,
-        `2️⃣ <b>OmniCheck Agentic AI</b> — <a href="https://niaz.kz/projects/omnicheck">Case Study</a>`,
-        `3️⃣ <b>Core K-12 SIS (481→1 DB)</b> — <a href="https://niaz.kz/projects/core-sis">Case Study</a>`,
-        `4️⃣ <b>LuminaMath Olympiad</b> — <a href="https://niaz.kz/projects/luminamath">Case Study</a>`,
-        `5️⃣ <b>EduStaff HR & Workspace IAM</b> — <a href="https://niaz.kz/projects/hr-orizont">Case Study</a>`,
-        `6️⃣ <b>GM-App Admissions MIS</b> — <a href="https://niaz.kz/projects/gm-app">Case Study</a>`,
-        `7️⃣ <b>SSP Elective Engine</b> — <a href="https://niaz.kz/projects/ssp">Case Study</a>`,
-        `8️⃣ <b>3D-Secure Corporate CMS</b> — <a href="https://niaz.kz/projects/corporate-web-cms">Case Study</a>`,
-        `9️⃣ <b>5-Agent AI Media OS</b> — <a href="https://niaz.kz/projects/media-os">Case Study</a>`,
-        `🔟 <b>CampusCast Smart TV & SD-WAN</b> — <a href="https://niaz.kz/projects/smart-tv-signage">Case Study</a>`,
+        `2️⃣ <b>OmniCheck v2 Agentic AI</b> — <a href="https://niaz.kz/projects/omnicheck">Case Study</a>`,
+        `3️⃣ <b>OpenNote (2.3 MB Rust Tauri v2)</b> — <a href="https://niaz.kz/projects/opennote">Case Study</a>`,
+        `4️⃣ <b>UnlockBoard (Rust Ed25519 MDM)</b> — <a href="https://niaz.kz/projects/unlockboard">Case Study</a>`,
+        `5️⃣ <b>Core K-12 SIS (481→1 DB SSOT)</b> — <a href="https://niaz.kz/projects/core-sis">Case Study</a>`,
+        `6️⃣ <b>Factura B2B (1.1 MB Rust FinTech)</b> — <a href="https://niaz.kz/projects/factura-b2b">Case Study</a>`,
+        `7️⃣ <b>OMR Exam Platform (Sekonic SR-6000)</b> — <a href="https://niaz.kz/projects/omr-platform">Case Study</a>`,
+        `8️⃣ <b>LuminaMath &amp; Infomatrix</b> — <a href="https://niaz.kz/projects/luminamath">Case Study</a>`,
+        `9️⃣ <b>«Береке» 5-Tab Family OS</b> — <a href="https://niaz.kz/projects/my-family">Case Study</a>`,
+        `🔟 <b>8-Site SD-WAN, Smart TV &amp; Proxmox 9.2</b> — <a href="https://niaz.kz/projects/school-it-infra">Case Study</a>`,
         ``,
-        `🔗 Барлық 13 жоба каталогы: <a href="https://niaz.kz/projects">niaz.kz/projects</a>`,
+        `🔗 Барлық 18 жоба каталогы: <a href="https://niaz.kz/projects">niaz.kz/projects</a>`,
       ].join("\n");
 
       await sendTelegram(chatId, projectsText, inlineKeyboard);

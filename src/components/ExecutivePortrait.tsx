@@ -26,27 +26,27 @@ export default function ExecutivePortrait({
   const systems = [
     {
       name: "Auto-Tender GovTech AI",
-      meta: "4-Layer AI · Kaspi/1688/OEM ROI",
-      badge: "0.005s Cache",
+      meta: "tenderscan.kz · 0.005s Cache",
+      badge: "Live SaaS",
       href: "/projects/auto-tender",
     },
     {
-      name: "OmniCheck Agentic AI",
-      meta: "4 Modes · Mastery Loop · GDPR",
-      badge: "B2B SaaS",
+      name: "OmniCheck v2 Agentic AI",
+      meta: "omnicheck.niaz.kz · Cloud Run",
+      badge: "Live SaaS",
       href: "/projects/omnicheck",
     },
     {
-      name: "Core K-12 SIS & API",
-      meta: "PostgreSQL 16 · 9 Modules · SSO",
-      badge: "481 → 1 DB",
-      href: "/projects/core-sis",
+      name: "OpenNote & UnlockBoard",
+      meta: "Rust Tauri/Axum · Ed25519",
+      badge: "2.3 MB",
+      href: "/projects/opennote",
     },
     {
-      name: "SD-WAN, NOC & Smart TV",
-      meta: "MikroTik · Proxmox · SQLite WAL",
-      badge: "41x TTFB",
-      href: "/projects/school-it-infra",
+      name: "Core SIS, Factura & SD-WAN",
+      meta: "CT 100–107 · 1.1 MB Rust",
+      badge: "8 Units",
+      href: "/projects/core-sis",
     },
   ];
 

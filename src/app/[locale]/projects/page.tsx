@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -221,34 +222,47 @@ export default function ProjectsPage() {
                   </div>
                 </div>
 
-                {/* Footer Actions (Strictly Internal) */}
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200/80 dark:border-white/10">
+                {/* Footer Actions */}
+                <div className="flex flex-wrap items-center justify-between gap-2.5 pt-4 border-t border-slate-200/80 dark:border-white/10">
                   <Link
                     href={`/projects/${project.slug}`}
                     className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-slate-900 dark:text-white hover:text-amber-600 dark:hover:text-amber transition-colors"
                   >
                     <span>
                       {locale === "kk"
-                        ? "Толық Архитектура & Кейс"
+                        ? "Архитектура & Кейс"
                         : locale === "ru"
-                        ? "Архитектура и разбор кейса"
+                        ? "Архитектура и кейс"
                         : "Architecture & Case Study"}
                     </span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
 
-                  {project.b2bReady && (
-                    <Link
-                      href={`/contact?product=${project.slug}`}
-                      className="px-3.5 py-1.5 rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 font-mono text-xs font-semibold hover:bg-emerald-500/20 transition-colors"
-                    >
-                      {locale === "kk"
-                        ? "B2B Демо"
-                        : locale === "ru"
-                        ? "B2B-демо"
-                        : "B2B Demo"}
-                    </Link>
-                  )}
+                  <div className="flex items-center gap-2">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-amber text-slate-950 font-mono text-[11px] font-bold hover:bg-amber/90 transition-colors"
+                      >
+                        <span>{project.liveUrl.replace(/^https?:\/\//, "")}</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    )}
+                    {project.b2bReady && (
+                      <Link
+                        href={`/contact?product=${project.slug}`}
+                        className="px-3 py-1.5 rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 font-mono text-[11px] font-semibold hover:bg-emerald-500/20 transition-colors"
+                      >
+                        {locale === "kk"
+                          ? "B2B Демо"
+                          : locale === "ru"
+                          ? "B2B-демо"
+                          : "B2B Demo"}
+                      </Link>
+                    )}
+                  </div>
                 </div>
               </motion.article>
             );

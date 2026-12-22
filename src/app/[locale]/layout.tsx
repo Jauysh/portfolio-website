@@ -48,23 +48,23 @@ const SEO_BY_LOCALE: Record<
 > = {
   kk: {
     title:
-      "Азамат Жауыш — Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect",
+      "Азамат Жауыш — AI SaaS, Rust Systems & IT Infrastructure Architect",
     description:
-      "7 оқу кампусының цифрлық экожүйесін, жоғары жүктемелі веб-платформаларын (LuminaMath, SSP, GM-App, EduStaff IAM), мультимодальды ЖИ EdTech SaaS (OmniCheck) өнімдерін және 100 TB+ корпоративтік инфрақұрылымын басынан аяғына дейін құрастырушы.",
+      "Коммерциялық AI SaaS (Auto-Tender, OmniCheck v2), Rust жүйелері (OpenNote 2.3 МБ, UnlockBoard, Factura B2B 1.1 МБ), аппаратуралық OMR және 8-кампустық K-12 OS / SD-WAN архитекторы.",
     ogLocale: "kk_KZ",
   },
   en: {
     title:
-      "Azamat Jauysh — Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect",
+      "Azamat Jauysh — AI SaaS, Rust Systems & IT Infrastructure Architect",
     description:
-      "End-to-end architect of multimodal AI EdTech SaaS (OmniCheck), high-concurrency Olympiad & school MIS platforms (LuminaMath, SSP, GM-App, EduStaff IAM), and 7-campus network & 100 TB+ cloud infrastructure.",
+      "End-to-end architect of commercial AI SaaS (Auto-Tender, OmniCheck v2), ultra-lean Rust systems (OpenNote 2.3 MB, UnlockBoard, Factura B2B), hardware OMR, and 8-unit K-12 OS / SD-WAN infrastructure.",
     ogLocale: "en_US",
   },
   ru: {
     title:
-      "Азамат Жауыш — Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect",
+      "Азамат Жауыш — AI SaaS, Rust Systems и IT-Архитектор",
     description:
-      "End-to-End архитектор цифровой экосистемы сети из 7 кампусов: мультимодальный ИИ EdTech SaaS (OmniCheck), высоконагруженные платформы (LuminaMath, SSP, GM-App, EduStaff IAM) и корпоративная сеть / 100 ТБ+ облако.",
+      "End-to-End архитектор коммерческих AI SaaS (Auto-Tender, OmniCheck v2), сверхлегких Rust-систем (OpenNote 2.3 МБ, UnlockBoard, Factura B2B), аппаратного OMR и инфраструктуры SD-WAN 8 кампусов.",
     ogLocale: "ru_RU",
   },
 };
@@ -92,19 +92,20 @@ export async function generateMetadata({
     keywords: [
       "Azamat Jauysh",
       "Азамат Жауыш",
-      "Full-Stack Engineer",
-      "AI Product Engineer",
-      "EdTech SaaS Architect",
+      "AI SaaS Architect",
+      "Rust Systems Engineer",
+      "Tauri v2",
+      "Rust Axum",
+      "Auto-Tender",
       "OmniCheck",
-      "LuminaMath",
-      "EduStaff IAM",
-      "IT Infrastructure Architect",
+      "OpenNote",
+      "UnlockBoard",
+      "Factura B2B",
+      "Hardware OMR",
       "Next.js 16",
-      "TypeScript",
-      "PostgreSQL",
-      "MikroTik CAPsMAN",
-      "Google Workspace Enterprise",
-      "1C Enterprise EDT",
+      "PostgreSQL 16",
+      "MikroTik WireGuard SD-WAN",
+      "Proxmox VE",
     ],
     alternates: getAlternates(loc, ""),
     openGraph: {
@@ -179,21 +180,21 @@ export default async function RootLayout({
         name: "Azamat Jauysh",
         alternateName: "Азамат Жауыш",
         jobTitle:
-          "Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect",
+          "AI SaaS, Rust Systems & IT Infrastructure Architect",
         url: getLocalizedUrl(loc, ""),
         email: "mailto:a.jauysh@gmail.com",
         sameAs: ["https://github.com/jauysh", "https://t.me/jauysh"],
         knowsLanguage: ["kk", "ru", "tr", "en", "ar"],
         knowsAbout: [
-          "Next.js",
-          "TypeScript",
-          "Multimodal AI Systems",
-          "EdTech SaaS Architecture",
-          "PostgreSQL & Prisma",
-          "Google Cloud Run",
-          "MikroTik RouterOS & CAPsMAN",
-          "VLAN & WireGuard VPN",
-          "Google Workspace Enterprise Administration",
+          "Rust (Tauri v2, Axum, SQLx)",
+          "Next.js & TypeScript",
+          "Python FastAPI & Multimodal AI Systems",
+          "EdTech & GovTech SaaS Architecture",
+          "Ed25519 Cryptography & Offline TOTP",
+          "Hardware USB OMR Integration (.NET 8)",
+          "PostgreSQL 16 & SQLite WAL",
+          "Google Cloud Run & Cloudflare Workers",
+          "MikroTik WireGuard SD-WAN & Proxmox VE",
           "1C:Enterprise ERP & EDT",
         ],
       },

@@ -142,10 +142,10 @@ export default function AboutPage() {
               </div>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 {locale === "kk"
-                  ? "Идея мен бизнес-логикадан бастап мульти-тенанттық архитектураға, агенттік мультимодальды ЖИ конвейерлеріне (Gemini 2.5 Vision / GPT-4o + BullMQ), транзакциялық ДҚБЖ блоктауларына (PostgreSQL Serializable) және B2B төлем шлюздеріне дейін толық циклде әзірлеу."
+                  ? "Коммерциялық AI SaaS (Auto-Tender, OmniCheck v2), Rust десктоп/жүйелік өнімдер (OpenNote 2.3 МБ, UnlockBoard Ed25519, Factura B2B 1.1 МБ), аппаратуралық USB OMR көпірлері (.NET 8) және Polar.sh / Kaspi B2B монетизациясын толық циклде құрастыру."
                   : locale === "ru"
-                  ? "Полный цикл создания коммерческих и корпоративных платформ: от бизнес-логики и мультитенантного роутинга до агентских конвейеров Vision LLM (BullMQ), транзакций PostgreSQL Serializable и платежных шлюзов."
-                  : "Full-lifecycle ownership from domain modeling and multi-tenancy to agentic Vision LLM pipelines, PostgreSQL Serializable locking, and B2B payment gateway integration."}
+                  ? "Полный цикл создания коммерческих AI SaaS (Auto-Tender, OmniCheck v2), системных Rust-продуктов (OpenNote 2.3 МБ, UnlockBoard Ed25519, Factura B2B 1.1 МБ), аппаратных USB-мостов OMR (.NET 8) и биллинга Polar.sh / Kaspi."
+                  : "Full-lifecycle ownership of commercial AI SaaS (Auto-Tender, OmniCheck v2), ultra-lean Rust systems (OpenNote 2.3 MB, UnlockBoard Ed25519, Factura B2B 1.1 MB), hardware USB OMR bridges (.NET 8), and Polar.sh / Kaspi monetization."}
               </p>
             </div>
 
@@ -223,7 +223,7 @@ export default function AboutPage() {
                 {locale === "kk" ? "Азамат Жауыш (Azamat Jauysh)" : "Azamat Jauysh (Азамат Жауыш)"}
               </h2>
               <p className="font-mono text-sm text-emerald-600 dark:text-emerald-400 font-semibold">
-                Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect
+                AI SaaS, Rust Systems &amp; IT Infrastructure Architect
               </p>
             </div>
 
@@ -315,65 +315,65 @@ export default function AboutPage() {
             <div className="space-y-3 text-xs sm:text-sm">
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
                 <div className="flex flex-wrap justify-between gap-2 font-bold text-slate-900 dark:text-white">
-                  <span>1. Auto-Tender GovTech AI &amp; OmniCheck Agentic EdTech SaaS</span>
+                  <span>1. Commercial AI SaaS &amp; Rust Products (Auto-Tender · OmniCheck v2 · OpenNote · UnlockBoard)</span>
                   <span className="font-mono text-xs text-amber-600 dark:text-amber">
-                    FastAPI · Next.js · Gemini 2.5 Vision · BullMQ · Sharp dHash
+                    Rust (Tauri v2 / Axum) · FastAPI · Next.js · Gemini 2.5 · Polar.sh / Kaspi
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 mt-1">
                   {locale === "kk"
-                    ? "Auto-Tender: 5 тендер порталы, 4-қабатты нейро-символдық AI спецификация верификаторы (0.005с кэш, 0% бан), 6–12 айлық Pre-RFP болжамы және ҚР/1688/OEM таза маржасы. OmniCheck: 4 Workspace режимі, Concept Gap → Mastery Recovery → Morning Warm-up агенттік циклі, HTML5 Canvas GDPR Privacy Shield және <1с 64-bit dHash."
+                    ? "Auto-Tender: 5 тендер порталы, 4-қабатты ЖИ верификаторы (0.005с RLS кэш, $0 Cloud Run, Kaspi + Polar.sh). OmniCheck v2: 4 режим, Mastery Recovery, Canvas Top-7% GDPR, QR/PIN кіру. OpenNote (2.3 МБ Tauri v2, 60 FPS 4K DirectInk, офлайн кілттер) және UnlockBoard (5-crate Rust, Ed25519, офлайн TOTP)."
                     : locale === "ru"
-                    ? "Auto-Tender: 5 тендерных площадок, 4-уровневая самопроверка ИИ (кэш 0.005с, 0% бана), прогноз планов за 6–12 мес. и расчет маржи РК/1688/OEM. OmniCheck: 4 режима Workspace, агентский цикл Mastery Recovery, браузерная маскировка ФИО (Canvas GDPR) и 64-bit dHash (<1 сек)."
-                    : "Auto-Tender: 5 procurement portals, 4-layer neuro-symbolic AI spec/price verifier (0.005s cache, 0% ban risk), 6–12 mo Pre-RFP forecast, and retail/1688/OEM ROI. OmniCheck: 4 Workspace Modes, autonomous Mastery Recovery pedagogical loop, client-side Canvas Top-7% GDPR Shield, and <1s 64-bit dHash."}
+                    ? "Auto-Tender: 5 площадок закупок, 4-уровневый ИИ (0.005с кэш, $0 Cloud Run, Kaspi + Polar.sh). OmniCheck v2: 4 режима, Mastery Recovery, Canvas GDPR, вход по QR/PIN. OpenNote (2.3 МБ Tauri v2, 60 FPS 4K, офлайн-ключи) и UnlockBoard (5-crate Rust, Ed25519, офлайн TOTP)."
+                    : "Auto-Tender: 5 procurement portals, 4-layer AI verifier (0.005s RLS cache, $0 Cloud Run, Kaspi + Polar.sh). OmniCheck v2: 4 modes, Mastery Recovery, Canvas GDPR, QR/PIN auth. OpenNote (2.3 MB Tauri v2, 60 FPS 4K, offline keys) & UnlockBoard (5-crate Rust, Ed25519, offline TOTP)."}
                 </p>
               </div>
 
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
                 <div className="flex flex-wrap justify-between gap-2 font-bold text-slate-900 dark:text-white">
-                  <span>2. Core K-12 SIS (481→1 DB), LuminaMath Olympiad &amp; SSP Electives</span>
+                  <span>2. Core K-12 SIS (SSOT), National Olympiads &amp; Hardware OMR (Sekonic SR-6000)</span>
                   <span className="font-mono text-xs text-amber-600 dark:text-amber">
-                    PostgreSQL 16 · Google Cloud Run · Serializable Locks · Socket.IO
+                    PostgreSQL 16 · .NET 8 USB Bridge · Cloud Run · Socket.IO
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 mt-1">
                   {locale === "kk"
-                    ? "Core SIS: 8 бөлімшенің 481 қағаз/Excel формасын біріктірген 9-модульдік PostgreSQL 16 ядросы және REST API шлюзі. LuminaMath: 1,200 параллель сұранысты көтеретін олимпиада платформасы және BYTEA OMR PDF тарату (<1мс B-Tree). SSP: Prisma Serializable (0% overbooking) және WebSocket тірі квоталары."
+                    ? "Core SIS: 481 форманы біріктірген 100% DB-First PostgreSQL 16 ядросы (CT 107, Migrations 001–031). OMR Platform: Windows x86 .NET 8 USB агенті (6,000 парақ/сағ) + 2-пластиналы CMYK PDF генераторы. LuminaMath (1,200 req/s, тірі PDF штамп), Infomatrix (GitHub AI + QR Jury) және SSP (Serializable)."
                     : locale === "ru"
-                    ? "Core SIS: 9-модульное ядро PostgreSQL 16 (оцифровка 481 формы 8 подразделений) и единый REST API-шлюз. LuminaMath: серверлесс-олимпиада (1 200 параллельных запросов) и потоковая выдача OMR PDF из BYTEA (<1 мс). SSP: выбор элективов на Prisma Serializable (0% овербукинга) и Socket.IO."
-                    : "Core SIS: 9-module PostgreSQL 16 Single Source of Truth replacing 481 forms across 8 units + REST API Gateway. LuminaMath: 1,200-concurrency Cloud Run Olympiad engine with BYTEA OMR PDF streaming (<1ms). SSP: Prisma Serializable elective locking (0% overbooking) & live WebSockets."}
+                    ? "Core SIS: 100% DB-First ядро PostgreSQL 16 (CT 107, Миграции 001–031). OMR Platform: Windows x86 .NET 8 USB-агент (6 000 л/ч) + CMYK PDF генератор. LuminaMath (1 200 потоков, штамповка PDF), Infomatrix (ИИ-отбор + QR-жюри) и SSP (Serializable)."
+                    : "Core SIS: 100% DB-First PostgreSQL 16 SSOT (CT 107, Migrations 001–031). OMR Platform: Windows x86 .NET 8 USB bridge (6,000 sheets/hr) + 2-plate CMYK PDF generator. LuminaMath (1,200 req/s, live PDF stamping), Infomatrix (GitHub AI + QR Jury), and SSP (Serializable)."}
                 </p>
               </div>
 
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
                 <div className="flex flex-wrap justify-between gap-2 font-bold text-slate-900 dark:text-white">
-                  <span>3. GM-App MIS, EduStaff HR/IAM (582), 5-Agent Media OS &amp; 3D-Secure CMS</span>
+                  <span>3. Rust Factura B2B (1.1 MB), EduStaff IAM, GM-App MIS, 3D-Secure CMS &amp; Family OS</span>
                   <span className="font-mono text-xs text-amber-600 dark:text-amber">
-                    Next.js · PHP 8.4 Bridge · Google Workspace SDK · 3D-Secure
+                    Rust musl / Axum · Next.js · PHP 8.4 · Supabase Realtime · 3D-Secure
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 mt-1">
                   {locale === "kk"
-                    ? "30 беттік Excel орнына 50+ менеджерге арналған тірі PostgreSQL MIS; 582 қызметкердің IAM жазбасы, QR олимпиада дипломдары мен 239 мұғалім портфолиосы (13.3мс TTFB); 29 арналы 5-агенттік AI маркетинг хабы (SRT субтитр, Ad Spy, Lead CRM); 30 маршруттық гибридтік CMS және 3D-Secure эквайринг."
+                    ? "Factura B2B (~1.1 МБ RAM Rust, SHA-256 + Gemini OCR + IBAN MOD-97 + банк экспорты); 582 IAM & QR дипломдар (13.3 мс TTFB); 50+ басшыға арналған GM-App MIS; Zero-SQLite Media OS (29 арна); 30 маршруттық 3D-Secure CMS; 5-табты «Береке» Family OS (YNAB + Меню + ДДСҰ)."
                     : locale === "ru"
-                    ? "Замена 30-листового Excel на живую PostgreSQL MIS для 50+ руководителей; 582 записи IAM сотрудников и реестр QR-дипломов олимпиад (13.3 мс TTFB); 5-агентный ИИ-маркетинг на 29 каналов (SRT, Ad Spy, Lead CRM); 30-маршрутная гибридная CMS с 3D-Secure эквайрингом."
-                    : "Replaced 30-sheet Excel with live PostgreSQL MIS for 50+ managers; unified 582 staff IAM records & QR-verified Olympiad diplomas (13.3ms TTFB); 5-Agent AI Marketing OS across 29 channels (SRT subtitles, Ad Spy, Lead CRM); 30-route hybrid CMS with bank 3D-Secure tuition acquiring."}
+                    ? "Factura B2B (~1.1 МБ RAM Rust, SHA-256 + Gemini OCR + IBAN MOD-97 + экспорт в банк); 582 IAM и QR-дипломы (13.3 мс); GM-App MIS для 50+ руководителей; Zero-SQLite Media OS (29 каналов); 3D-Secure CMS; 5-табная «Береке» Family OS (YNAB + Меню + ВОЗ)."
+                    : "Factura B2B (~1.1 MB RAM Rust, SHA-256 + Gemini OCR + IBAN MOD-97 + bank export); 582 IAM & QR diplomas (13.3ms); GM-App MIS for 50+ managers; Zero-SQLite Media OS (29 ch); 3D-Secure CMS; 5-tab Bereke Family OS (YNAB + Menu + WHO First-Aid)."}
                 </p>
               </div>
 
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
                 <div className="flex flex-wrap justify-between gap-2 font-bold text-slate-900 dark:text-white">
-                  <span>4. 7-Campus WireGuard SD-WAN, 5-Layer DMZ, CampusCast TV &amp; 1C Cluster</span>
+                  <span>4. 8-Site WireGuard SD-WAN, Proxmox VE 9.2, 5-Layer DMZ, Smart TV &amp; 1C Cluster</span>
                   <span className="font-mono text-xs text-amber-600 dark:text-amber">
-                    MikroTik RouterOS v7 · Proxmox VE · Python/SQLite WAL · Postgres Pro 1C 16
+                    MikroTik RouterOS v7 · Proxmox VE 9.2 · AdGuard DNS · Python/SQLite WAL · Postgres Pro 1C
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 mt-1">
                   {locale === "kk"
-                    ? "MikroTik CRS418/RB4011 SD-WAN (~7мс RTT), CAPsMAN Wi-Fi 6 (65+ AP), 802.1X; 12 МБ RAM тұтынатын кастомды Python/SQLite WAL Helpdesk, Live NOC (TTFB 41 есе жылдам) және 7 кампустың Smart TV эфирі; түнгі Ansible DR мен chattr +i бэкаптары; Linux 1C 8.3 + Git/EDT кластері."
+                    ? "8 нүктелі WireGuard SD-WAN (~7 мс RTT), 65+ Wi-Fi 6, 6× AdGuard Split-Horizon DNS, Google SSO IT Repo; 12–13 МБ RAM Python/SQLite Helpdesk, NOC (41x TTFB) және CampusCast Smart TV (HTTP 206, ffmpeg); Ansible DR, chattr +i және Linux 1C 8.3 кластері."
                     : locale === "ru"
-                    ? "Магистраль MikroTik CRS418/RB4011 SD-WAN (~7 мс RTT), CAPsMAN Wi-Fi 6 (65+ точек), 802.1X; кастомные сервисы Python/SQLite WAL (12 МБ RAM, TTFB в 41 раз быстрее) и вещание Smart TV 7 кампусов; ночной DR Ansible и бэкапы chattr +i; кластер 1С 8.3 на Linux + Git/EDT."
-                    : "MikroTik CRS418/RB4011 SD-WAN (~7ms RTT), CAPsMAN Wi-Fi 6 (65+ APs), 802.1X; custom 12 MB RAM Python/SQLite WAL Helpdesk, Live NOC (41x faster TTFB) & 7-campus Smart TV broadcast engine; Ansible nightly DR & chattr +i immutable backups; Linux 1C 8.3 + Git/EDT cluster."}
+                    ? "8 узлов WireGuard SD-WAN (~7 мс RTT), 65+ Wi-Fi 6, 6× AdGuard Split-Horizon DNS, Google SSO IT Repo; 12–13 МБ RAM Python Helpdesk, NOC (41x TTFB) и CampusCast Smart TV (HTTP 206, ffmpeg); Ansible DR, chattr +i и кластер 1С 8.3 на Linux."
+                    : "8-site WireGuard SD-WAN (~7ms RTT), 65+ Wi-Fi 6 APs, 6× AdGuard Split-Horizon DNS, Google SSO IT Repo; 12–13 MB RAM Python Helpdesk, NOC (41x TTFB) & CampusCast Smart TV (HTTP 206, ffmpeg); Ansible DR, chattr +i & Linux 1C 8.3 cluster."}
                 </p>
               </div>
             </div>

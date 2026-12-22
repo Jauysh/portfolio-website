@@ -1,79 +1,36 @@
-# Azamat Jauysh (Азамат Жауыш) — Comprehensive AI & LLM Technical Reference (llms-full.txt)
+# Azamat Jauysh (Азамат Жауыш) — Full Technical Dossier & 18-System Architecture Catalog
 
-## 1. Executive Profile
-- **Full Name**: Azamat Jauysh (Азамат Жауыш)
-- **Primary Title**: Full-Cycle AI Product & Infrastructure Architect
-- **Official Website**: `https://niaz.kz`
-- **Locations**: Chișinău, Moldova · Almaty / Taraz, Kazakhstan (Serving EU, UK, Central Asia & Global Remote)
-- **Working Languages**: Kazakh (Native), Russian (Fluent), Turkish (Fluent), English (Professional), Arabic (Basic)
-- **Direct Contact**: `a.jauysh@gmail.com` · `https://t.me/jauysh` · `https://github.com/Jauysh`
-
-## 2. Core Architectural Differentiator
-Azamat Jauysh bridges two disciplines rarely combined in one engineer:
-1. **Commercial Multimodal & Neuro-Symbolic AI SaaS Engineering**: FastAPI (Python 3.12), Next.js 16 App Router, React 19, TypeScript, Gemini 2.5 Flash Vision / GPT-4o, PostgreSQL 16 (Serializable isolation & BYTEA streaming), Redis 7 + BullMQ, Google Cloud Run, and Zero-Trust B2B paywalls.
-2. **Carrier-Grade Multi-Campus IT & Private Cloud Infrastructure**: End-to-end design and operation of an 8-unit international K-12 network (MikroTik CRS418/RB4011 WireGuard SD-WAN, 65+ CAPsMAN Wi-Fi 6 APs, FreeRADIUS 802.1X, Proxmox VE CT 100–107, 5-Layer DMZ, 12 MB RAM Python/SQLite WAL daemons, Ansible DR, chattr +i immutable backups, and 100 TB+ Google Workspace IAM).
+> Canonical Portfolio: https://niaz.kz | Operator: ЖК «NIAZ» | Email: a.jauysh@gmail.com | Telegram: https://t.me/jauysh | GitHub: https://github.com/Jauysh
 
 ---
 
-## 3. Detailed Case Studies Catalog (13 Production Systems)
+## 1. Executive Profile
+- **Role**: AI SaaS, Rust Systems & Enterprise IT Infrastructure Architect.
+- **Core Stack**: Rust (`Tauri v2`, `Axum`, `SQLx`, `egui`, `musl`), Next.js 16 / React 19, TypeScript, Python 3.12 (`FastAPI`, `PyMuPDF`, `ReportLab`), `.NET 8` (`win-x86` USB hardware bridges), Gemini 2.5 Vision, PostgreSQL 16, SQLite 3 WAL, Google Cloud Run, Cloudflare Workers + D1, MikroTik WireGuard SD-WAN, Proxmox VE 9.2, and 1C:Enterprise 8.3.
+- **Languages**: Kazakh (Native), Russian (Fluent), Turkish (Fluent), English (Professional), Arabic (Basic).
 
-### [01] Auto-Tender — AI GovTech, 4-Layer Spec Verifier & Global Sourcing Terminal
-- **Internal Case Study**: `https://niaz.kz/en/projects/auto-tender`
-- **Problem**: B2B suppliers waste hours reading PDF technical specs across 5 procurement portals, risk 24-month RNU blacklisting from hidden traps, hit API rate-limit bans, and suffer from LLM price hallucinations.
-- **Architecture**:
-  - **5-Layer GoszakupAntiBanGuard**: Semaphore(1), human jitter, Circuit Breaker, dedicated KZ IPv4 Proxy, and Supabase PostgreSQL caching (`0.005s` reads, `0%` ban risk).
-  - **4-Layer Neuro-Symbolic AI Verification**: PyMuPDF PDF Evidence Quote grounding + Serper regional/1688/Alibaba factory search + deterministic `temperature=0.0` Gemini 2.5 Judge + autonomous Reflexion retry loop.
-  - **3-Tab Terminal**: Active multi-portal lots, 6–12 month Pre-RFP `/v3/plans` budget forecasting, and HS-Code customs OEM supply chain graph with 411+ verified tender winners CRM.
-  - **Security & Monetization**: DevTools-proof server-side DEMO redaction, Web-First Email OTP + Telegram WebApp HMAC-SHA256 auth, anti-sharing device limits, and multi-rail B2B billing.
+---
 
-### [02] OmniCheck — Agentic AI Homework Grading & Mastery Recovery SaaS
-- **Internal Case Study**: `https://niaz.kz/en/projects/omnicheck`
-- **Problem**: Manual grading of handwritten STEM notebooks consumes 10–15h/week per teacher without resolving underlying student concept gaps, while raw photo uploads expose student PII to external LLMs.
-- **Architecture**:
-  - **4 Adaptive Workspace Modes & 6-Tier RBAC**: Tailored UX for Solo Teachers, Tutoring Centers, Single Schools, and Multi-Branch School Networks across 6 locales (including RTL).
-  - **Autonomous Pedagogical Loop (Auto-Pilot & Co-Pilot)**: `Concept Gap` diagnosis → interactive Socratic `Mastery Recovery` → teacher 3-problem `Morning Warm-up` → parent jargon-free `Compassionate Briefing`.
-  - **Client-Side GDPR Privacy Shield & Perceptual dHash**: Browser HTML5 Canvas compresses 15MB scans to ~250KB and redacts the top 7% PII header prior to upload; Sharp 64-bit `dHash` flags peer copying in `<1s`.
+## 2. Commercial Flagships (Live ЖК «NIAZ» Products)
+1. **Auto-Tender GovTech AI** (`https://tenderscan.kz` | Case Study: `https://niaz.kz/en/projects/auto-tender`): 5 national procurement portals, 4-layer neuro-symbolic PDF verifier (`temp=0` Gemini + Serper + Reflexion), 5-layer AntiBanGuard (`0.005s` Supabase RLS cache), `$0`-idle Cloud Run, Kaspi Pay B2B + Polar.sh 24/7 MoR (HMAC-SHA256), daily Telegram growth cron, GA4/Meta Pixel/Clarity, and 13 bilingual SSR SEO/GEO pages.
+2. **OmniCheck v2 Agentic AI** (`https://omnicheck.niaz.kz` | Case Study: `https://niaz.kz/en/projects/omnicheck`): 4-scale (`Solo` → `Network`) Vision AI grading & Mastery Recovery SaaS on `$0`-idle Cloud Run + Supabase (`schema=v2`) + GCS S3 + Gemini 2.5 Flash; client-side Top-7% Canvas GDPR mask, 64-bit dHash, Google OAuth + passwordless QR/4-digit PIN, Teacher Batch Scanner, Photo-to-Assignment, Warm Family Briefing, 4 locales (`KK/RU/EN/AR` RTL), Kaspi + Polar.sh + Meta CAPI.
+3. **OpenNote Smartboard Suite** (`https://opennote.niaz.kz` | Case Study: `https://niaz.kz/en/projects/opennote`): `2.3 MB` Rust (Tauri v2) + 4K DirectInk whiteboard (`<0.5s` cold start, `~60–85 MB RAM`, 60 FPS on 4 GB OPS), `0px` live desktop overlay over Chrome/Adobe PDF → multi-page PDF export, 10 primary-school rulings (`65°` cursive), 2–3 student split-board, AD GPO `.exe/.msi`, and Cloudflare Workers + D1 + Polar.sh offline `ON1.` keys (`v1.2.1`, 53 Vitest tests).
+4. **UnlockBoard Smartboard MDM** (`https://niaz.kz/en/projects/unlockboard`): 5-crate Rust (`Edition 2024`) monorepo (`protocol`, `server`, `agent-core`, `agent-service`, `agent-ui`) with Windows `LocalSystem` Session 0 watchdog, ACL Named Pipe IPC, `egui/eframe` lock screen (`~20–35 MB RAM`), Ed25519 pairing, 30s QR unlock, single-use offline RFC 6238 TOTP, WiX `.msi`, and LAN-to-SaaS architecture.
 
-### [03] Core SIS — Central K-12 Student Information System & Unified API Gateway
-- **Internal Case Study**: `https://niaz.kz/en/projects/core-sis`
-- **Architecture**: Isolated PostgreSQL 16 Single Source of Truth (`Proxmox CT 107`) consolidating **481 legacy paper/Excel forms (72 document groups)** across 8 units into **9 relational modules** (`core`, `hr`, `students`, `admissions`, `finance`, `academics`, `olympiads`, `events_pr`, `assets_docs`), with strict Google SSO allowlist RBAC, 24h auto-suspend IAM lifecycle, quadrilingual (`RO/RU/TR/EN`) A4 official document generation, and a unified REST API Gateway.
+---
 
-### [04] LuminaMath — High-Concurrency National Math Olympiad Engine
-- **Internal Case Study**: `https://niaz.kz/en/projects/luminamath`
-- **Architecture**: Auto-scaling Google Cloud Run (`1,200` concurrent request capacity, `700+` peak simultaneous users), atomic PostgreSQL 6-digit candidate ID upserts, in-memory JSZip bulk admin matching into stateless PostgreSQL `BYTEA` OMR PDF streaming (`<1 ms` B-Tree lookup, 120s RAM cache), PIN lockout, and Google-only OAuth 2.0 admin SSO.
-
-### [05] EduStaff IAM — Multi-Campus HR, Olympiad Registry & Workspace Portal
-- **Internal Case Study**: `https://niaz.kz/en/projects/hr-orizont`
-- **Architecture**: Ultra-lean (`~27 MB` RAM, `13.3 ms` TTFB behind Nginx WAF) Next.js + SQLite/JSON platform (`CT 106`) unifying **582 synced staff IAM records**, 239 public faculty portfolios, 1-click Google Workspace offboarding, expat visa watchdogs, the **1996–2026 Olympiad Medal Registry & printable QR-verified A4 diplomas**, and strict PII-stripping public APIs.
-
-### [06] GM-App — Multi-Campus Executive Admissions MIS & Outreach CRM
-- **Internal Case Study**: `https://niaz.kz/en/projects/gm-app`
-- **Architecture**: PostgreSQL + Next.js executive platform replacing a 30-sheet Excel workbook for 50+ managers across 7 campuses, featuring signed Google OAuth SSO, a 13-column live quota matrix with weekly deltas, a 5-stage entrance exam funnel, 321-school outreach CRM, and 1-click `.xlsx` exports.
-
-### [07] SSP — Real-Time Transactional Elective Selection Engine
-- **Internal Case Study**: `https://niaz.kz/en/projects/ssp`
-- **Architecture**: Custom Node.js + `Socket.IO v4.8` server wrapping Next.js 16 and Prisma `Serializable` PostgreSQL transactions (`0%` seat overbooking) across a 3-stage curriculum scheduler (`REAL/UMANIST` tracks, `GPA >= 8.0` gates).
-
-### [08] Multi-Campus Corporate Portal, CMS & 3D-Secure Tuition Gateway
-- **Internal Case Study**: `https://niaz.kz/en/projects/corporate-web-cms`
-- **Architecture**: 30-route trilingual Next.js SSG + hardened Native PHP 8.4 CMS Bridge replacing a 4.1 GB WordPress monolith, preserving live 15-field bank 3D-Secure tuition acquiring, 4-tranche discount calculator, live Faculty/Olympiad API sync, 2,773 SQL-stripped GDPR alumni profiles, HTTPS Gmail OAuth2, and `llms.txt` GEO/AEO.
-
-### [09] Enterprise Media OS — 5-Agent AI Marketing Office & 29-Channel Hub
-- **Internal Case Study**: `https://niaz.kz/en/projects/media-os`
-- **Architecture**: Zero-Password governance across 29 channels (7 branches + HQ) featuring a **5-Agent AI Marketing Pipeline** (ethical audit, channel-native IG/FB/LinkedIn/YT copy, 4-language translation), 1-click AI photo enhance, HTML5 Canvas poster studio, AI video SRT subtitle generator, Competitor Ad Spy, and Social-to-Lead CRM.
-
-### [10] CampusCast TV — 7-Campus Smart TV Digital Signage Broadcast Engine
-- **Internal Case Study**: `https://niaz.kz/en/projects/smart-tv-signage`
-- **Architecture**: Lightweight Python + SQLite WAL broadcast daemon (`CT 103`) routed over MikroTik WireGuard SD-WAN static DNS and Nginx TLS, streaming global/per-branch announcements, 310 calendar milestones, birthdays, and live olympiad medalists to lobby Smart TVs across 7 campuses (`$0` per-screen recurring cost, 24/7 NOC monitored).
-
-### [11] Multi-Campus WireGuard SD-WAN, 5-Layer DMZ & 12MB RAM Live NOC
-- **Internal Case Study**: `https://niaz.kz/en/projects/school-it-infra`
-- **Architecture**: MikroTik `CRS418` + `RB4011` WireGuard SD-WAN (`~7 ms` inter-city RTT), 65+ CAPsMAN Wi-Fi 6 APs + FreeRADIUS 802.1X, Proxmox VE (`CT 100–107`), 5-Layer DMZ + Nginx WAF, custom `~12 MB` RAM Python/SQLite WAL Helpdesk & Live NOC (`41x` faster TTFB: `978ms → 23.6ms`), 02:00 AM Ansible router vaults, `chattr +i` immutable SQL dumps, and 100 TB Google Workspace.
-
-### [12] «Береке» PWA — Family Habit, Bonding & Digital Detox App
-- **Internal Case Study**: `https://niaz.kz/en/projects/my-family`
-- **Architecture**: Offline-first Next.js PWA combining LocalStorage persistence with multi-device Supabase Realtime PostgreSQL sync, 30–120 min Lockbox Digital Detox countdown, guided 21:30 parent-child bonding prompts, Gemini AI screen-time analytics, and nightly Telegram Bot scorecards.
-
-### [13] 1C:Enterprise 8.3 Linux Cluster & Git/EDT Integration
-- **Internal Case Study**: `https://niaz.kz/en/projects/1c-enterprise`
-- **Architecture**: 64-bit 1C:Enterprise 8.3 server cluster paired with Postgres Pro 1C v16 on Ubuntu Linux (`CT 105`), maintained via macOS `1C:EDT` + Git XML source decomposition (`.cfe` extensions, SKD analytics, RIB distributed store sync, and REST JSON bridges).
+## 3. Enterprise K-12 OS, Hardware OMR, Rust FinTech & Infrastructure (14 Systems)
+5. **Core K-12 SIS & API Gateway** (`https://niaz.kz/en/projects/core-sis`): 100% DB-First PostgreSQL 16 SSOT (`CT 107`, `Migrations 001–031`) unifying 481 forms across 8 units, Two-Bookmark portal menu, A4 official docs, 24h auto-IAM, and IT Executive Roadmap.
+6. **LuminaMath Olympiad Engine** (`https://niaz.kz/en/projects/luminamath`): Cloud Run (`1,200` concurrency), atomic 6-digit IDs, live `pdf-lib` official Latin name/ID stamping onto OMR PDFs, Cyrillic→Latin diploma transliteration, and dynamic GDPR opt-in.
+7. **Infomatrix Competition Platform** (`https://niaz.kz/en/projects/infomatrix`): Trilingual (`RO/EN/RU`) IT/AI/Robotics competition engine with 2-step `Code+PIN` registration, GitHub + Gemini AI screening, and Mobile QR Jury across 8 tracks.
+8. **EduStaff HR & Workspace IAM** (`https://niaz.kz/en/projects/hr-orizont`): `v3.2` SIS-First portal (`CT 106`, `13.3 ms` TTFB, `~27 MB RAM`), 582 IAM records, QR A4 diplomas, and zero-PII public APIs.
+9. **GM-App Admissions MIS** (`https://niaz.kz/en/projects/gm-app`): On-premise `CT 106/107` MIS for 50+ directors (`Migration 028` ACID triggers), 13-column quota matrix, 5-stage exam funnel, and 321-school CRM.
+10. **SSP Elective Engine** (`https://niaz.kz/en/projects/ssp`): Next.js 16 + Socket.IO scheduler on `CT 107` `?schema=ssp` with PostgreSQL `Serializable` seat locking (`0%` overbooking).
+11. **Multi-Campus Corporate Portal & 3D-Secure CMS** (`https://niaz.kz/en/projects/corporate-web-cms`): 100% DB-First 30-route Next.js SSG + PHP 8.4 Bridge, bank 3D-Secure tuition acquiring, and 2,773 GDPR alumni.
+12. **Enterprise Media OS v2.2** (`https://niaz.kz/en/projects/media-os`): Zero-SQLite, Zero-Password 29-channel hub on `CT 106` with 5-Agent AI pipeline, SRT subtitles, Alumni PR routing, and Lead CRM.
+13. **CampusCast Smart TV Signage** (`https://niaz.kz/en/projects/smart-tv-signage`): Zero-dependency Python 3 (`~13 MB RAM`, `CT 103`), HTTP 206 Range streaming (`5 GB`), `ffmpeg .mov` transcoding, 310 milestones, `$0/TV`.
+14. **OMR Exam Scanner Platform** (`https://niaz.kz/en/projects/omr-platform`): Hardware-to-cloud Sekonic SR-6000 suite: Windows `x86` `.NET 8` USB WebSocket bridge + offline JSONL, FastAPI + PG 16, 2-plate CMYK (`Drop-out Pink`) offset PDF generator, and React 19 portal (`6,000 sheets/hr`).
+15. **Multi-Campus WireGuard SD-WAN & 12MB NOC** (`https://niaz.kz/en/projects/school-it-infra`): Proxmox VE 9.2 (`CT 100–107`), 8 SD-WAN sites (`~7ms` RTT), 6× AdGuard Split-Horizon DNS, Google SSO IT Repo, 41x faster Helpdesk/NOC, Ansible DR, and `chattr +i` backups.
+16. **Factura B2B (Rust Accounts Payable)** (`https://niaz.kz/en/projects/factura-b2b`): Static `musl` Rust (`Axum + SQLite WAL`, `~1.1 MB RAM`, `CT 106`), `0 ms SHA-256` dedup, Gemini invoice OCR, `IBAN MOD-97` / `IDNO` validation, 5-role SSO approval, and `1CClientBankExchange .txt/.csv` export.
+17. **«Береке» Family OS (5-Tab PWA)** (`https://niaz.kz/en/projects/my-family`): Offline-first PWA uniting habits & AI screen-time, YNAB envelope finance + AI/TG Kaspi receipt parsing, 44-dish 4-week meal-to-grocery bridge, 8 WHO/AAP home first-aid protocols, and Telegram OTP conflict-free sync.
+18. **1C:Enterprise 8.3 Linux Cluster** (`https://niaz.kz/en/projects/1c-enterprise`): 64-bit Ubuntu + Postgres Pro 1C v16 (`CT 105`), 1C:EDT + Git XML pipeline, and REST/JSON bridges.

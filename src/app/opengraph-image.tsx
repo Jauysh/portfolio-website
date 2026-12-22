@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Azamat Jauysh — Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect";
+  "Azamat Jauysh — AI SaaS, Rust Systems & IT Infrastructure Architect";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -101,7 +101,7 @@ export default function OpenGraphImage() {
               maxWidth: "1020px",
             }}
           >
-            Full-Stack & AI Product Engineer | EdTech & IT Infrastructure Architect
+            AI SaaS, Rust Systems &amp; Enterprise IT Architect
           </div>
           <div
             style={{
@@ -111,9 +111,8 @@ export default function OpenGraphImage() {
               maxWidth: "960px",
             }}
           >
-            End-to-end architect of commercial AI SaaS (Auto-Tender, OmniCheck),
-            a 9-module K-12 Core SIS, and 8-unit SD-WAN &amp; 100 TB+ cloud
-            infrastructure.
+            Commercial products (Auto-Tender · OmniCheck · OpenNote), ultra-lean
+            Rust systems, hardware OMR, and 8-unit SD-WAN &amp; Proxmox cloud.
           </div>
         </div>
 
@@ -153,10 +152,10 @@ export default function OpenGraphImage() {
             </div>
             <div style={{ display: "flex", flexDirection: "column" }}>
               <span style={{ fontSize: "28px", fontWeight: 800, color: "#fbbf24" }}>
-                13 Systems
+                18 Systems
               </span>
               <span style={{ fontSize: "13px", color: "#94a3b8" }}>
-                Production AI SaaS &amp; K-12 OS
+                Rust · AI SaaS · K-12 OS
               </span>
             </div>
           </div>

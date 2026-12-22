@@ -1,18 +1,15 @@
 # STATUS.md — niaz.kz (Engineering Brand & B2B Product Studio)
 
-> Соңғы жаңарту: `2026-12-06` · Негізгі бранч: `main` · Продакшн: `https://niaz.kz`
+> Соңғы жаңарту: `2026-12-22` · Негізгі бранч: `main` · Продакшн: `https://niaz.kz`
 
 ---
 
 ## 1. Маңызды Сәулеттік Шешімдер (Architectural Decisions)
 
-- **Технологиялық стек:** `Next.js 16.4.6` (App Router, SSG `64/64` статикалық бет + API Routes), `React 19.2`, `TypeScript 5`, `Tailwind CSS v4`, `next-intl v4`, `framer-motion`.
-- **3-Флагмандық Bento Иерархиясы (`Linear / Apple Bento UX`):**
-  - Басты бет (`src/app/[locale]/page.tsx`, `src/components/FlagshipBento.tsx`) **3 ірі экожүйеге** топтастырылды:
-    1. `Auto-Tender` (GovTech AI & B2B Sourcing ROI радары, 4-қабатты Neuro-Symbolic верификатор).
-    2. `OmniCheck` (Agentic EdTech AI + карточка ішіндегі интерактивті client-side **GDPR PII Mask** ауыстырғышы).
-    3. `8-Unit K-12 Digital OS` (`Core K-12 SIS` орталық PostgreSQL 16 ядросы және оған жалғанған 8 кампустық модуль + B2B ERP/PWA жолағы).
-  - Мәтін көлемі басты бетте **~63%-ға** (`1 873` → `698` сөз), ал `/projects` каталогында **~44%-ға** ықшамдалды. Ұзын техникалық талдаулар тек `/projects/[slug]` ішкі беттерінде (`13` өндірістік жүйе) қалдырылды.
+- **Технологиялық стек:** `Next.js 16.4.6` (App Router, SSG `79/79` статикалық бет + API Routes), `React 19.2`, `TypeScript 5`, `Tailwind CSS v4`, `next-intl v4`, `framer-motion`.
+- **Коммерциялық 3 Өнім + 8-Кампус Экожүйесі (`18` Өндірістік Жүйе, `Linear / Apple Bento UX`):**
+  - Басты бет (`src/app/[locale]/page.tsx`, `src/components/FlagshipBento.tsx`) жоғарғы қатарда **3 коммерциялық ЖК «NIAZ» өнімін** (`Auto-Tender`, `OmniCheck v2` + интерактивті GDPR PII переключателі, `OpenNote & UnlockBoard` Rust Smartboard Suite), ал астында **8-кампустық K-12 OS + Rust FinTech (`Factura B2B`) + OMR Hardware (`Sekonic SR-6000`)** экожүйесін көрсетеді.
+  - Барлық сипаттамалар кәсіби минималистік стильде сақталған, толық талдау `/projects/[slug]` ішкі беттерінде (`18` жүйе).
 - **Көптілділік (i18n) және SEO / AI-GEO:**
   - Тілдер: `kk` (әдепкі, префикссіз `/`), `en` (`/en`), `ru` (`/ru`) — `localePrefix: 'as-needed'`, **`localeDetection: false`**.
   - Каноникалық URL мен `hreflang` (`kk`, `en`, `ru`, `x-default`) тек бір орталықтан — `src/lib/seo.ts` арқылы генерацияланады.
@@ -68,8 +65,9 @@
 1. **Next.js 16 ерекшеліктері (`AGENTS.md`):**
    - Ескі `src/middleware.ts` орнына `src/proxy.ts` қолданылады.
    - Беттердегі `params` — асинхронды `Promise` (`const { locale, slug } = await params`). Жаңа код жазар алдында `node_modules/next/dist/docs/` тексерілуі тиіс.
-2. **Сыртқы жоба сілтемелеріне қатаң тыйым (`Zero External Project Links`):**
-   - Кейстерге, карточкаларға, `sitemap.xml` немесе `public/llms*.txt` файлдарына клиенттердің/мектептің ішкі домендерін және `liveUrl` / `repoUrl` сілтемелерін жазуға болмайды.
+2. **Сыртқы сілтемелер саясаты (`Commercial Only / Zero Client Domains`):**
+   - `liveUrl` сілтемелері **тек өзіміздің 3 коммерциялық ЖК «NIAZ» өніміне** беріледі: `https://tenderscan.kz`, `https://omnicheck.niaz.kz`, `https://opennote.niaz.kz`.
+   - Мектептің және клиенттердің ішкі домендерін кодқа, `sitemap.xml` немесе `public/llms*.txt` файлдарына жазуға қатаң тыйым салынады (`0` сәйкестік).
 3. **Google Search Console және `localeDetection: false`:**
    - `src/i18n/routing.ts` ішінде `localeDetection: false` міндетті түрде сақталуы керек. Оны қосса, `Accept-Language` бойынша `307` редирект іске қосылып, GSC-де `Page with redirect` және каноникалық дубликаттар пайда болады.
 4. **Ескі маршруттарды өшіргенде `308` редирект қою:**
