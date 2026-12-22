@@ -12,6 +12,7 @@
 - [Home & Commercial Flagships (KK)](https://niaz.kz)
 - [Home & Commercial Flagships (EN)](https://niaz.kz/en)
 - [Home & Commercial Flagships (RU)](https://niaz.kz/ru)
+- [For Business Owners — Turnkey Automation & AI Audit](https://niaz.kz/business)
 - [All 18 Case Studies & B2B Catalog](https://niaz.kz/en/projects)
 - [Multi-Campus SD-WAN, Proxmox 9.2 & 5-Layer DMZ](https://niaz.kz/en/infrastructure)
 - [Executive Profile & 1-Page Printable CV](https://niaz.kz/en/about)

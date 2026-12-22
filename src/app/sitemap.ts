@@ -3,7 +3,7 @@ import { ALL_PROJECTS } from "@/data/projectsData";
 import { getAlternates, getLocalizedUrl } from "@/lib/seo";
 
 const LOCALES = ["kk", "en", "ru"] as const;
-const ROUTES = ["", "/projects", "/infrastructure", "/about", "/contact"] as const;
+const ROUTES = ["", "/business", "/projects", "/infrastructure", "/about", "/contact"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

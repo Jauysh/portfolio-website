@@ -10,11 +10,13 @@ import {
   ShieldCheck,
   Mail,
   CheckCircle2,
+  MessageCircle,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { FormEvent, useState, useSyncExternalStore } from "react";
 import { useLocale } from "next-intl";
 import { B2B_PRODUCTS } from "@/data/projectsData";
+import { WHATSAPP_DISPLAY, getWhatsAppUrl } from "@/data/siteContent";
 import { pickLocale } from "@/data/types";
 import { trackGAEvent } from "@/components/GoogleAnalytics";
 
@@ -321,6 +323,30 @@ export default function ContactPage() {
               </h2>
 
               <ul className="space-y-5 text-sm">
+                <li className="flex items-start gap-3.5">
+                  <MessageCircle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
+                  <div>
+                    <span className="block text-xs font-mono text-slate-400 uppercase">
+                      WhatsApp · B2B ({locale === "kk" ? "Ең жылдам" : locale === "ru" ? "Быстрый ответ" : "Fastest"})
+                    </span>
+                    <a
+                      href={getWhatsAppUrl(locale)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-emerald-600 dark:text-emerald-400 hover:underline font-mono font-bold block"
+                    >
+                      {WHATSAPP_DISPLAY}
+                    </a>
+                    <span className="text-[11px] text-slate-500 dark:text-slate-400">
+                      {locale === "kk"
+                        ? "ЖК «NIAZ» · Ресми шарт · ЭСФ · АВР"
+                        : locale === "ru"
+                        ? "ИП «NIAZ» · Официальный договор · ЭСФ · АВР"
+                        : "Official B2B Contract & Invoicing"}
+                    </span>
+                  </div>
+                </li>
+
                 <li className="flex items-start gap-3.5">
                   <Mail className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
                   <div>

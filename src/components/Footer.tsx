@@ -30,6 +30,16 @@ export default function Footer() {
 
         <div className="flex flex-wrap items-center justify-center gap-4 font-mono text-[11px]">
           <Link
+            href="/business"
+            className="hover:text-emerald-500 transition-colors font-semibold text-emerald-600 dark:text-emerald-400"
+          >
+            {locale === "kk"
+              ? "Бизнеске / B2B"
+              : locale === "ru"
+              ? "Для бизнеса"
+              : "For Business"}
+          </Link>
+          <Link
             href="/projects"
             className="hover:text-cyan-500 transition-colors"
           >

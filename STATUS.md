@@ -6,7 +6,10 @@
 
 ## 1. Маңызды Сәулеттік Шешімдер (Architectural Decisions)
 
-- **Технологиялық стек:** `Next.js 16.4.6` (App Router, SSG `79/79` статикалық бет + API Routes), `React 19.2`, `TypeScript 5`, `Tailwind CSS v4`, `next-intl v4`, `framer-motion`.
+- **Технологиялық стек:** `Next.js 16.4.6` (App Router, SSG `82/82` статикалық бет + API Routes), `React 19.2`, `TypeScript 5`, `Tailwind CSS v4`, `next-intl v4`, `framer-motion`.
+- **Екі аудиторияға арналған конверсиялық сәулет (`/` + `/business`):**
+  - Басты бет (`/`) бизнес тіліндегі «Проблема → Шешім» блоктарымен, WhatsApp (`+7 707 101 24 08`) + 15-мин аудит батырмаларымен, 2-режимді Бизнес/Мектеп ROI калькуляторымен және 3 коммерциялық өнім / 18 кейс дәлелімен жасалған.
+  - Жарнама трафигіне арналған жаргонсыз бөлек лендинг — `/business` (`kk/ru/en`).
 - **Коммерциялық 3 Өнім + 8-Кампус Экожүйесі (`18` Өндірістік Жүйе, `Linear / Apple Bento UX`):**
   - Басты бет (`src/app/[locale]/page.tsx`, `src/components/FlagshipBento.tsx`) жоғарғы қатарда **3 коммерциялық ЖК «NIAZ» өнімін** (`Auto-Tender`, `OmniCheck v2` + интерактивті GDPR PII переключателі, `OpenNote & UnlockBoard` Rust Smartboard Suite), ал астында **8-кампустық K-12 OS + Rust FinTech (`Factura B2B`) + OMR Hardware (`Sekonic SR-6000`)** экожүйесін көрсетеді.
   - Барлық сипаттамалар кәсіби минималистік стильде сақталған, толық талдау `/projects/[slug]` ішкі беттерінде (`18` жүйе).

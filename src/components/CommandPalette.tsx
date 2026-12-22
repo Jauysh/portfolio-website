@@ -58,6 +58,18 @@ export default function CommandPalette() {
         action: () => router.push("/"),
       },
       {
+        id: "nav-business",
+        label:
+          locale === "kk"
+            ? "Кәсіпкерлерге арналған қызметтер & Тегін аудит"
+            : locale === "ru"
+            ? "Решения для бизнеса и бесплатный аудит"
+            : "B2B Solutions & Free 15-Min Audit",
+        sub: "For Business · /business",
+        icon: Sparkles,
+        action: () => router.push("/business"),
+      },
+      {
         id: "nav-projects",
         label:
           locale === "kk"

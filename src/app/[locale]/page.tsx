@@ -3,16 +3,25 @@
 import { motion } from "framer-motion";
 import {
   ArrowRight,
+  ArrowUpRight,
   Building2,
   Users,
   Cloud,
   Globe,
   ShieldCheck,
   FileText,
+  MessageCircle,
+  CheckCircle2,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { useLocale } from "next-intl";
-import { HERO_CONTENT, IMPACT_METRICS } from "@/data/siteContent";
+import {
+  HERO_CONTENT,
+  IMPACT_METRICS,
+  BUSINESS_SOLUTIONS,
+  WORK_STEPS,
+  getWhatsAppUrl,
+} from "@/data/siteContent";
 import { ALL_PROJECTS } from "@/data/projectsData";
 import { pickLocale } from "@/data/types";
 import ArchitectureBenchmarks from "@/components/ArchitectureBenchmarks";
@@ -119,27 +128,29 @@ export default function Home() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-1">
-                  <Link
-                    href="/projects"
-                    className="group inline-flex items-center justify-center space-x-2 bg-slate-900 text-white dark:bg-amber dark:text-slate-950 px-6 py-3.5 rounded-xl font-semibold hover:bg-slate-800 dark:hover:bg-amber/90 transition-all shadow-lg shadow-slate-900/10 dark:shadow-amber/10 text-sm sm:text-base"
+                  <a
+                    href={getWhatsAppUrl(locale)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center justify-center gap-2 bg-emerald-500 text-slate-950 px-6 py-3.5 rounded-xl font-bold hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20 text-sm sm:text-base"
                   >
-                    <span>{pickLocale(HERO_CONTENT.primaryCta, locale)}</span>
-                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform shrink-0" />
-                  </Link>
+                    <MessageCircle className="w-4 h-4 shrink-0" />
+                    <span>{pickLocale(HERO_CONTENT.whatsappCta, locale)}</span>
+                  </a>
 
                   <Link
                     href="/contact"
-                    className="inline-flex items-center justify-center px-5 py-3.5 rounded-xl font-medium border border-emerald-500/30 bg-emerald-500/10 text-emerald-700 hover:bg-emerald-500/20 dark:text-emerald-300 transition-colors text-sm sm:text-base"
+                    className="inline-flex items-center justify-center px-5 py-3.5 rounded-xl font-semibold bg-slate-900 text-white dark:bg-amber dark:text-slate-950 hover:opacity-90 transition-all text-sm sm:text-base"
                   >
                     {pickLocale(HERO_CONTENT.secondaryCta, locale)}
                   </Link>
 
                   <Link
-                    href="/about#cv"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl font-mono text-xs sm:text-sm border border-slate-200 text-slate-700 hover:bg-slate-100 dark:border-white/10 dark:text-white dark:hover:bg-white/5 transition-colors"
+                    href="/projects"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 rounded-xl font-mono text-xs sm:text-sm border border-slate-200 text-slate-700 hover:bg-slate-100 dark:border-white/10 dark:text-white dark:hover:bg-white/5 transition-colors"
                   >
-                    <FileText className="w-4 h-4 text-amber-600 dark:text-amber shrink-0" />
-                    <span>{pickLocale(HERO_CONTENT.cvCta, locale)}</span>
+                    <span>{pickLocale(HERO_CONTENT.primaryCta, locale)}</span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                   </Link>
                 </div>
               </div>
@@ -147,6 +158,73 @@ export default function Home() {
               <div className="w-full">
                 <ExecutivePortrait locale={locale} />
               </div>
+            </div>
+          </motion.section>
+
+          {/* 1.5 PAIN -> SOLUTION FOR BUSINESS OWNERS */}
+          <motion.section variants={itemVariants} className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+              <div>
+                <h2 className="text-xs font-mono tracking-widest text-emerald-600 dark:text-emerald-400 uppercase">
+                  {"// "}
+                  {locale === "kk"
+                    ? "СІЗДІҢ ҚАНДАЙ МӘСЕЛЕҢІЗДІ ШЕШЕМІН?"
+                    : locale === "ru"
+                    ? "КАКИЕ ЗАДАЧИ БИЗНЕСА Я РЕШАЮ?"
+                    : "WHAT BUSINESS PROBLEMS DO I SOLVE?"}
+                </h2>
+                <p className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">
+                  {locale === "kk"
+                    ? "Қол еңбегі мен IT-шығынды нақты нәтижеге айналдырамыз"
+                    : locale === "ru"
+                    ? "Понятные решения без лишнего IT-жаргона"
+                    : "Clear outcomes without technical jargon"}
+                </p>
+              </div>
+              <Link
+                href="/business"
+                className="text-xs font-mono font-bold text-amber-600 dark:text-amber hover:underline inline-flex items-center gap-1"
+              >
+                <span>
+                  {locale === "kk"
+                    ? "Кәсіпкерлерге арналған бет"
+                    : locale === "ru"
+                    ? "Страница для бизнеса"
+                    : "For Business Owners"}
+                </span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {BUSINESS_SOLUTIONS.map((item) => (
+                <Link
+                  key={item.id}
+                  href={item.href}
+                  className="group p-5 rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-[#111622] hover:border-emerald-500/40 transition-all flex flex-col justify-between gap-4 shadow-sm dark:shadow-none"
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">
+                        {pickLocale(item.resultTag, locale)}
+                      </span>
+                    </div>
+                    <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors leading-snug">
+                      {pickLocale(item.pain, locale)}
+                    </h3>
+                    <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                      {pickLocale(item.solution, locale)}
+                    </p>
+                  </div>
+                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white inline-flex items-center gap-1 transition-colors">
+                    <span>
+                      {locale === "kk" ? "Шешімді көру" : locale === "ru" ? "Смотреть кейс" : "View solution"}
+                    </span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </div>
+                </Link>
+              ))}
             </div>
           </motion.section>
 
@@ -189,17 +267,17 @@ export default function Home() {
                 <h2 className="text-xs font-mono tracking-widest text-slate-400 dark:text-white/50 uppercase">
                   {"// "}
                   {locale === "kk"
-                    ? "3 ФЛАГМАНДЫҚ ЭКОЖҮЙЕ (BENTO ARCHITECTURE)"
+                    ? `ДАЙЫН ӨНІМДЕР ЖӘНЕ НАҚТЫ ДӘЛЕЛ (${ALL_PROJECTS.length} ЖҮЙЕ)`
                     : locale === "ru"
-                    ? "3 ФЛАГМАНСКИЕ ЭКОСИСТЕМЫ (BENTO ARCHITECTURE)"
-                    : "3 FLAGSHIP PRODUCTION ECOSYSTEMS"}
+                    ? `ГОТОВЫЕ ПРОДУКТЫ И РАБОЧИЕ КЕЙСЫ (${ALL_PROJECTS.length} СИСТЕМ)`
+                    : `LIVE PRODUCTS & PRODUCTION PROOF (${ALL_PROJECTS.length} SYSTEMS)`}
                 </h2>
                 <p className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">
                   {locale === "kk"
-                    ? "GovTech AI, Agentic EdTech және 8-Кампустық Мектеп ОС"
+                    ? "Тірі коммерциялық SaaS, Rust жүйелері және 8-кампустық ОС"
                     : locale === "ru"
-                    ? "GovTech AI, Agentic EdTech и школьная ОС 8 кампусов"
-                    : "GovTech AI, Agentic EdTech & 8-Campus School OS"}
+                    ? "Живые коммерческие SaaS, Rust-системы и ОС 8 кампусов"
+                    : "Live Commercial SaaS, Rust Systems & 8-Campus OS"}
                 </p>
               </div>
               <Link
@@ -218,6 +296,26 @@ export default function Home() {
             </div>
 
             <FlagshipBento locale={locale} />
+          </motion.section>
+
+          {/* 3.5 SIMPLE 3-STEP WORK PROCESS */}
+          <motion.section variants={itemVariants} className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {WORK_STEPS.map((s) => (
+              <div
+                key={s.step}
+                className="p-5 rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-white/[0.02] space-y-1.5"
+              >
+                <span className="text-xs font-mono font-bold text-amber-600 dark:text-amber">
+                  {s.step}
+                </span>
+                <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+                  {pickLocale(s.title, locale)}
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {pickLocale(s.desc, locale)}
+                </p>
+              </div>
+            ))}
           </motion.section>
 
           {/* 4. INTERACTIVE ROI CALCULATOR + SLIM STACK STRIP */}
@@ -259,25 +357,28 @@ export default function Home() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
+              <a
+                href={getWhatsAppUrl(locale)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold hover:bg-emerald-400 transition-colors text-sm"
+              >
+                <MessageCircle className="w-4 h-4 shrink-0" />
+                <span>{pickLocale(HERO_CONTENT.whatsappCta, locale)}</span>
+              </a>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-amber text-slate-950 font-semibold hover:bg-amber/90 transition-colors text-sm"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-amber text-slate-950 font-semibold hover:bg-amber/90 transition-colors text-sm"
               >
-                <span>
-                  {locale === "kk"
-                    ? "Демо & Консультация"
-                    : locale === "ru"
-                    ? "Запросить демо"
-                    : "Schedule Demo"}
-                </span>
+                <span>{pickLocale(HERO_CONTENT.secondaryCta, locale)}</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />
               </Link>
               <Link
                 href="/about#cv"
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-white/20 text-white hover:bg-white/10 transition-colors font-mono text-xs sm:text-sm"
+                className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-white/20 text-white hover:bg-white/10 transition-colors font-mono text-xs"
               >
                 <FileText className="w-4 h-4 shrink-0" />
-                <span>Engineering CV</span>
+                <span>CV</span>
               </Link>
             </div>
           </motion.section>

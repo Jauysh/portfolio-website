@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { ALL_PROJECTS } from "@/data/projectsData";
+import { getWhatsAppUrl } from "@/data/siteContent";
 
 export default function ExecutivePortrait({
   locale = "kk",
@@ -169,14 +170,22 @@ export default function ExecutivePortrait({
             <Mail className="w-3.5 h-3.5 text-amber-500 shrink-0" />
             <span className="truncate">a.jauysh@gmail.com</span>
           </a>
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 shrink-0">
+            <a
+              href={getWhatsAppUrl(locale)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-700 dark:text-emerald-300 font-bold transition-colors"
+            >
+              WhatsApp
+            </a>
             <a
               href="https://t.me/jauysh"
               target="_blank"
               rel="noopener noreferrer"
               className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 text-slate-800 dark:text-slate-200 transition-colors"
             >
-              Telegram
+              TG
             </a>
             <a
               href="https://github.com/Jauysh"

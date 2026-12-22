@@ -1,15 +1,30 @@
 import { LocalizedText, ProjectBlockId } from "./types";
 
+export const WHATSAPP_NUMBER = "77071012408";
+export const WHATSAPP_DISPLAY = "+7 707 101 24 08";
+
+export function getWhatsAppUrl(locale: string, customText?: string): string {
+  const defaultText =
+    locale === "kk"
+      ? "Сәлеметсіз бе, Азамат! niaz.kz сайтынан жазып тұрмын. Бизнесті автоматтандыру / IT жүйе бойынша сөйлескім келеді."
+      : locale === "ru"
+      ? "Здравствуйте, Азамат! Пишу с сайта niaz.kz. Хочу обсудить автоматизацию бизнеса / ИТ-систему."
+      : "Hi Azamat! Reaching out from niaz.kz regarding B2B automation / software architecture.";
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    customText || defaultText
+  )}`;
+}
+
 export const HERO_CONTENT = {
   badge: {
-    kk: "Product Studio & Principal Architecture",
-    en: "Product Studio & Principal Architecture",
-    ru: "Product Studio & Principal Architecture",
+    kk: "ЖК «NIAZ» · AI & IT Engineering Studio",
+    en: "NIAZ Studio · AI & IT Engineering",
+    ru: "ИП «NIAZ» · AI и ИТ-студия",
   },
   roleTitle: {
-    kk: "AI SaaS, Rust Systems & Infrastructure Architect",
-    en: "AI SaaS, Rust Systems & Infrastructure Architect",
-    ru: "AI SaaS, Rust Systems и IT-Архитектор",
+    kk: "B2B Автоматтандыру · AI Өнімдер · IT Инфрақұрылым",
+    en: "B2B Automation · AI Products · IT Infrastructure",
+    ru: "B2B Автоматизация · AI-продукты · ИТ-инфраструктура",
   },
   name: {
     kk: "Азамат Жауыш",
@@ -17,24 +32,29 @@ export const HERO_CONTENT = {
     ru: "Азамат Жауыш",
   },
   headline: {
-    kk: "Коммерциялық AI SaaS, Rust жүйелері және 8-кампустық цифрлық экожүйелер",
-    en: "Commercial AI SaaS, Rust Systems & 8-Campus Digital Ecosystems",
-    ru: "Коммерческие AI SaaS, Rust-системы и экосистемы 8 кампусов",
+    kk: "Бизнесіңіздегі қол еңбегін, Excel хаосын және IT-шығынды нақты жүйемен шешемін",
+    en: "Eliminating manual work, Excel chaos, and IT overhead with AI & reliable software",
+    ru: "Убираю ручной труд, хаос в Excel и ИТ-потери с помощью AI и надежных систем",
   },
   subHeadline: {
-    kk: "GovTech пен EdTech AI платформаларын, 2.3 МБ Rust смарт-тақта және қаржы жүйелерін, OMR аппаратуралық көпірін және SD-WAN / Proxmox бұлтын End-to-End жобалаймын.",
-    en: "End-to-end architect of live GovTech & EdTech AI SaaS, 2.3 MB Rust desktop/MDM systems, hardware-to-cloud OMR, and 8-unit SD-WAN / Proxmox infrastructure.",
-    ru: "End-to-End разработка живых платформ GovTech и EdTech AI, сверхлегких Rust-систем (1.1–2.3 МБ), аппаратного OMR и инфраструктуры SD-WAN / Proxmox.",
+    kk: "Тендер, білім беру, қаржы және көп филиалды бизнеске арналған дайын AI өнімдері мен кілтпен тапсырылатын IT жүйелер — 18 өндірістік жүйемен дәлелденген.",
+    en: "Production AI products and turnkey software/infrastructure for procurement, education, finance, and multi-branch companies — backed by 18 live systems.",
+    ru: "Готовые AI-продукты и ИТ-системы под ключ для тендеров, образования, финансов и филиальных сетей — подтверждено 18 рабочими системами.",
+  },
+  whatsappCta: {
+    kk: "WhatsApp-қа жазу",
+    en: "Chat on WhatsApp",
+    ru: "Написать в WhatsApp",
   },
   primaryCta: {
-    kk: "Барлық 18 жүйе каталогы",
-    en: "Explore All 18 Systems",
-    ru: "Каталог из 18 систем",
+    kk: "18 жүйе каталогы",
+    en: "Explore 18 Systems",
+    ru: "Каталог 18 систем",
   },
   secondaryCta: {
-    kk: "B2B Демо сұрау",
-    en: "Request B2B Demo",
-    ru: "Запросить B2B-демо",
+    kk: "Тегін 15-мин аудит",
+    en: "Free 15-Min Audit",
+    ru: "Бесплатный аудит (15 мин)",
   },
   cvCta: {
     kk: "CV (1-бет PDF)",
@@ -42,6 +62,137 @@ export const HERO_CONTENT = {
     ru: "CV (1 стр. PDF)",
   },
 };
+
+export const BUSINESS_SOLUTIONS: {
+  id: string;
+  pain: LocalizedText;
+  solution: LocalizedText;
+  resultTag: LocalizedText;
+  href: string;
+}[] = [
+  {
+    id: "excel-finance",
+    pain: {
+      kk: "Excel хаосы & қолмен есеп",
+      en: "Excel chaos & manual accounting",
+      ru: "Хаос в Excel и ручной учет",
+    },
+    solution: {
+      kk: "Шот төлеу, CRM, 1С және басқару есебін бір жүйеге жинаймыз — қате мен қайталама жұмыс жойылады.",
+      en: "Unify supplier invoices, CRM, 1C ERP, and management dashboards into one reliable system.",
+      ru: "Объединяем оплату счетов, CRM, 1С и управленческие дашборды в одну систему без ошибок.",
+    },
+    resultTag: {
+      kk: "1–3 аптада іске қосу",
+      en: "Live in 1–3 weeks",
+      ru: "Запуск за 1–3 недели",
+    },
+    href: "/projects/factura-b2b",
+  },
+  {
+    id: "tenders-ai",
+    pain: {
+      kk: "Тендер, сатылым & баяу жауап",
+      en: "Tenders, sales & slow follow-up",
+      ru: "Тендеры, продажи и рутина",
+    },
+    solution: {
+      kk: "Құжатты секундта тексеретін AI-жүйелер, Telegram-боттар және дайын Auto-Tender платформасы.",
+      en: "AI document scanners, automated Telegram bots, and our live Auto-Tender sourcing terminal.",
+      ru: "ИИ-проверка спецификаций за секунды, Telegram-боты и готовая платформа Auto-Tender.",
+    },
+    resultTag: {
+      kk: "РНУ-дан қорғау & AI",
+      en: "AI Speed & Risk Shield",
+      ru: "Защита от РНУ и ИИ",
+    },
+    href: "/projects/auto-tender",
+  },
+  {
+    id: "schools-edtech",
+    pain: {
+      kk: "Жеке мектеп & оқу орталығы",
+      en: "Private schools & prep centers",
+      ru: "Частные школы и учебные центры",
+    },
+    solution: {
+      kk: "AI дәптер тексеру (OmniCheck), жеңіл смарт-тақта (OpenNote), оқушы/кадр базасы және олимпиадалар.",
+      en: "AI homework grading (OmniCheck), 2.3 MB smartboard suite (OpenNote), SIS, and Olympiad engines.",
+      ru: "ИИ-проверка тетрадей (OmniCheck), легкие доски (OpenNote), база учеников и олимпиады.",
+    },
+    resultTag: {
+      kk: "8 кампуста тексерілген",
+      en: "Proven across 8 campuses",
+      ru: "Проверено на 8 кампусах",
+    },
+    href: "/projects/omnicheck",
+  },
+  {
+    id: "branches-it",
+    pain: {
+      kk: "Филиалдар желісі & IT-ақаулар",
+      en: "Multi-branch networks & downtime",
+      ru: "Сеть филиалов и сбои ИТ",
+    },
+    solution: {
+      kk: "Барлық кеңселерді бір қорғалған желіге қосып, 24/7 тоқтаусыз бақылау мен бэкап орнатамыз.",
+      en: "Connect all offices over a secure encrypted network with 24/7 monitoring and ransomware-proof backups.",
+      ru: "Объединяем офисы в защищенную сеть с контролем 24/7 и неуязвимыми ночными бэкапами.",
+    },
+    resultTag: {
+      kk: "24/7 бақылау & қорғаныс",
+      en: "24/7 Uptime & Security",
+      ru: "Контроль 24/7 и защита",
+    },
+    href: "/infrastructure",
+  },
+];
+
+export const WORK_STEPS: {
+  step: string;
+  title: LocalizedText;
+  desc: LocalizedText;
+}[] = [
+  {
+    step: "01",
+    title: {
+      kk: "15-мин тегін талдау",
+      en: "Free 15-Min Audit",
+      ru: "Бесплатный разбор (15 мин)",
+    },
+    desc: {
+      kk: "WhatsApp не Zoom арқылы басты шығын мен қол еңбегін анықтаймыз.",
+      en: "We pinpoint your biggest manual bottlenecks and IT costs on a quick call.",
+      ru: "В WhatsApp или Zoom находим главные потери времени и ручной труд.",
+    },
+  },
+  {
+    step: "02",
+    title: {
+      kk: "Нақты баға мен мерзім",
+      en: "Clear Scope & Fixed Price",
+      ru: "Точная смета и срок",
+    },
+    desc: {
+      kk: "Артық функциясыз, нақты мерзім (1–4 апта) және ЖК «NIAZ» ресми шарты.",
+      en: "No bloat — fixed timeline (1–4 weeks), clear ROI, and official contract.",
+      ru: "Без лишних функций — четкий срок (1–4 недели) и официальный договор (ЭСФ/АВР).",
+    },
+  },
+  {
+    step: "03",
+    title: {
+      kk: "Іске қосу & үйрету",
+      en: "Launch & Team Training",
+      ru: "Запуск и обучение",
+    },
+    desc: {
+      kk: "Дайын жүйені қосып, командаңызды үйретіп, техникалық қолдау береміз.",
+      en: "We deploy the live system, train your staff, and provide ongoing support.",
+      ru: "Запускаем систему в работу, обучаем сотрудников и обеспечиваем поддержку.",
+    },
+  },
+];
 
 export const IMPACT_METRICS: {
   icon: string;
