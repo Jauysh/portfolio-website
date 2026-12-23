@@ -5,6 +5,9 @@ const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_REQUESTS = 5;
 const MAX_RATE_ENTRIES = 1000;
+const MIN_FORM_FILL_MS = 3000;
+const SPAM_MESSAGE_REGEX =
+  /(?:if you can['’]t reach me by phone|message me on\s+(?:max|whatsapp|telegram)\s*\+?\d{10,}|seo\s+promotion|buy\s+backlinks|crypto\s+recovery|online\s+casino)/i;
 
 function escapeHtml(input: string): string {
   return input
@@ -91,10 +94,16 @@ export async function POST(req: Request) {
       message = "",
       locale = "kk",
       website_hp = "",
+      formElapsedMs = 0,
     } = body ?? {};
 
-    // Honeypot check: bots fill hidden website_hp field
-    if (typeof website_hp === "string" && website_hp.trim().length > 0) {
+    // Honeypot & speed checks: bots fill hidden website_hp or submit in <3s
+    if (
+      (typeof website_hp === "string" && website_hp.trim().length > 0) ||
+      (typeof formElapsedMs === "number" &&
+        formElapsedMs > 0 &&
+        formElapsedMs < MIN_FORM_FILL_MS)
+    ) {
       return NextResponse.json({ ok: true, configured: true, mode: "filtered" });
     }
 
@@ -110,6 +119,10 @@ export async function POST(req: Request) {
         { ok: false, error: "Missing required fields" },
         { status: 400 }
       );
+    }
+
+    if (SPAM_MESSAGE_REGEX.test(cleanMessage)) {
+      return NextResponse.json({ ok: true, configured: true, mode: "filtered" });
     }
 
     const botToken = process.env.TELEGRAM_BOT_TOKEN;

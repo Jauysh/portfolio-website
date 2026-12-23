@@ -1,7 +1,31 @@
 import { NextRequest, NextResponse } from "next/server";
+import { ALL_PROJECTS } from "@/data/projectsData";
+
+const VALID_STATIC_ROUTES = new Set([
+  "",
+  "/",
+  "/business",
+  "/projects",
+  "/infrastructure",
+  "/about",
+  "/contact",
+]);
+
+const VALID_PROJECT_SLUGS = new Set(ALL_PROJECTS.map((p) => p.slug));
+
+function isValidPortfolioPath(rawPath: string): boolean {
+  const clean = rawPath.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
+  const normalized = clean.replace(/^\/(?:kk|en|ru)(?=\/|$)/, "") || "/";
+  if (VALID_STATIC_ROUTES.has(normalized)) return true;
+  if (normalized.startsWith("/projects/")) {
+    const slug = normalized.slice("/projects/".length);
+    return VALID_PROJECT_SLUGS.has(slug);
+  }
+  return false;
+}
 
 const BOT_UA_REGEX =
-  /bot|crawler|spider|crawling|googlebot|bingbot|yandex|baiduspider|duckduckbot|slurp|ahrefs|semrush|mj12bot|dotbot|petalbot|bytespider|facebookexternalhit|facebot|twitterbot|linkedinbot|telegrambot|whatsapp|discordbot|slackbot|applebot|pinterest|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|headlesschrome|phantomjs|prerender|vercel|curl|wget|python-requests|axios|go-http-client/i;
+  /bot|crawler|spider|crawling|googlebot|bingbot|yandex|baiduspider|duckduckbot|slurp|ahrefs|semrush|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|oai-searchbot|amazonbot|anthropic-ai|facebookexternalhit|facebot|twitterbot|linkedinbot|telegrambot|whatsapp|discordbot|slackbot|applebot|pinterest|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|headlesschrome|playwright|puppeteer|selenium|webdriver|scrapy|phantomjs|prerender|vercel|curl|wget|python-requests|axios|go-http-client/i;
 
 const RECENT_VISITOR_CACHE = new Map<string, number>();
 const COOLDOWN_MS = 30 * 60 * 1000; // 30 minutes per IP to prevent refresh spam
@@ -137,6 +161,14 @@ export async function POST(req: NextRequest) {
     if (body?.isOwner) {
       return NextResponse.json({ skipped: "owner_flag" });
     }
+    if (body?.isWebdriver) {
+      return NextResponse.json({ skipped: "webdriver" });
+    }
+
+    const pagePath = String(body?.path || "/").slice(0, 200);
+    if (!isValidPortfolioPath(pagePath)) {
+      return NextResponse.json({ skipped: "invalid_route" });
+    }
 
     // Extract Vercel Geo Headers
     const countryCode = req.headers.get("x-vercel-ip-country") || "";
@@ -151,7 +183,6 @@ export async function POST(req: NextRequest) {
       locationParts.length > 0 ? `${flag} ${locationParts.join(", ")}` : "🌍 Global";
 
     const { device, browser, os } = parseUserAgent(ua);
-    const pagePath = String(body?.path || "/").slice(0, 200);
     const referrer = String(body?.referrer || "Direct (Тікелей)").slice(0, 300);
     const screen = String(body?.screen || "").slice(0, 40);
     const language = String(body?.language || "").slice(0, 30);

@@ -13,7 +13,7 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { FormEvent, useState, useSyncExternalStore } from "react";
+import { FormEvent, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useLocale } from "next-intl";
 import { B2B_PRODUCTS } from "@/data/projectsData";
 import { WHATSAPP_DISPLAY, getWhatsAppUrl } from "@/data/siteContent";
@@ -26,6 +26,11 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [mailtoFallbackUrl, setMailtoFallbackUrl] = useState<string | null>(null);
   const [productOverride, setProductOverride] = useState<string | null>(null);
+  const loadedAtRef = useRef<number>(0);
+
+  useEffect(() => {
+    loadedAtRef.current = Date.now();
+  }, []);
 
   const urlSearch = useSyncExternalStore(
     () => () => {},
@@ -49,6 +54,7 @@ export default function ContactPage() {
       productOrService: String(formData.get("productOrService") || ""),
       message: String(formData.get("message") || ""),
       website_hp: String(formData.get("website_hp") || ""),
+      formElapsedMs: loadedAtRef.current ? Date.now() - loadedAtRef.current : 0,
       locale,
     };
 

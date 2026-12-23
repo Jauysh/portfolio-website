@@ -3,6 +3,29 @@
 import Script from "next/script";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, Suspense } from "react";
+import { ALL_PROJECTS } from "@/data/projectsData";
+
+const VALID_STATIC_ROUTES = new Set([
+  "",
+  "/",
+  "/business",
+  "/projects",
+  "/infrastructure",
+  "/about",
+  "/contact",
+]);
+
+const VALID_PROJECT_SLUGS = new Set(ALL_PROJECTS.map((p) => p.slug));
+
+function isValidPortfolioRoute(pathname: string): boolean {
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  const normalized = clean.replace(/^\/(?:kk|en|ru)(?=\/|$)/, "") || "/";
+  if (VALID_STATIC_ROUTES.has(normalized)) return true;
+  if (normalized.startsWith("/projects/")) {
+    return VALID_PROJECT_SLUGS.has(normalized.slice("/projects/".length));
+  }
+  return false;
+}
 
 declare global {
   interface Window {
@@ -79,7 +102,10 @@ function PageViewTracker({ gaId }: { gaId: string }) {
         window.location.hostname === "127.0.0.1" ||
         window.location.hostname.startsWith("192.168.");
 
-      if (!isOwner && !alreadyPinged && !isLocal) {
+      const isWebdriver = Boolean(navigator.webdriver);
+      const isValidRoute = isValidPortfolioRoute(pathname || "/");
+
+      if (!isOwner && !alreadyPinged && !isLocal && !isWebdriver && isValidRoute) {
         sessionStorage.setItem("niaz_visit_pinged", "1");
         const timezone =
           Intl.DateTimeFormat().resolvedOptions().timeZone || "";
@@ -95,6 +121,7 @@ function PageViewTracker({ gaId }: { gaId: string }) {
             screen,
             language: navigator.language || "",
             timezone,
+            isWebdriver,
           }),
         }).catch(() => {});
       }
